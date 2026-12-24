@@ -25,7 +25,7 @@ And thanks to everyone reading this; having people check out my mods means a lot
 
 ## Description
 
-Ever noticed how NPCs wear their normal seasonal outfits before and after a festival? With this mod, they will wear their festival outfits all day, from 6:00 AM to 2:00 AM! Now they actually realize it's the Egg Festival, Flower Dance, Luau, Dance of the Moonlight Jellies, Stardew Valley Fair, Spirit's Eve, Festival of Ice, or Feast of the Winter Star, and get dressed accordingly as soon as they wake up!
+Ever noticed how NPCs wear their normal seasonal outfits before and after a festival? With this add-on for **Seasonal Cute Characters**, they will wear their festival outfits all day, from 6:00 AM to 2:00 AM! Now they actually realize it's the Egg Festival, Flower Dance, Luau, Dance of the Moonlight Jellies, Stardew Valley Fair, Spirit's Eve, Festival of Ice, or Feast of the Winter Star, and get dressed accordingly as soon as they wake up!
 
 You can also toggle Spirit's Eve separately, in case you don't want Pelican Town turning into a Michael Jackson music video. There is also an option for the aerobics group, if you prefer Jodi doing her household chores all sweaty (no kink-shaming here).
 
