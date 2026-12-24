@@ -1,0 +1,120 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Emily",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.EmilyEggFest"
+      ],
+      "Entries": {
+        "Condition": "SEASON spring, DAY_OF_MONTH 13"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Emily",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.EmilyFlowerDance"
+      ],
+      "Entries": {
+        "Condition": "SEASON spring, DAY_OF_MONTH 24"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Emily",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.EmilyLuau"
+      ],
+      "Entries": {
+        "Condition": "SEASON summer, DAY_OF_MONTH 11"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Emily",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.EmilyJellies"
+      ],
+      "Entries": {
+        "Condition": "SEASON summer, DAY_OF_MONTH 28"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Emily",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.EmilyFair"
+      ],
+      "Entries": {
+        "Condition": "SEASON fall, DAY_OF_MONTH 16"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Emily",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.EmilySpirit"
+      ],
+      "Entries": {
+        "Condition": "SEASON fall, DAY_OF_MONTH 27"
+      },
+      "When": {
+        "DisableForSpiritsEve": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Emily",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.EmilyIceFestival"
+      ],
+      "Entries": {
+        "Condition": "SEASON winter, DAY_OF_MONTH 8"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Emily",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.EmilyWinterStar"
+      ],
+      "Entries": {
+        "Condition": "SEASON winter, DAY_OF_MONTH 25"
+      }
+    },
+    
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Emily",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.EmilyAerobics"
+      ],
+      "Entries": {
+        "Condition": "DAY_OF_WEEK Tuesday, WEATHER Town Sun Wind Snow, !IS_FESTIVAL_DAY Any"
+      },
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, ExtraOutfitsEnabled": true,
+        "EnableAerobics": true
+      }
+    }
+  ]
+}

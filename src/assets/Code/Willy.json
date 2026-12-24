@@ -1,0 +1,31 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Willy",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.WillyFlowerDance"
+      ],
+      "Entries": {
+        "Condition": "SEASON spring, DAY_OF_MONTH 24"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Willy",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.WillySpirit"
+      ],
+      "Entries": {
+        "Condition": "SEASON fall, DAY_OF_MONTH 27"
+      },
+      "When": {
+        "DisableForSpiritsEve": false
+      }
+    }
+  ]
+}

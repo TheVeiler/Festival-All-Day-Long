@@ -1,0 +1,103 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Haley",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.HaleyEggFest"
+      ],
+      "Entries": {
+        "Condition": "SEASON spring, DAY_OF_MONTH 13"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Haley",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.HaleyFlowerDance"
+      ],
+      "Entries": {
+        "Condition": "SEASON spring, DAY_OF_MONTH 24"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Haley",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.HaleyLuau"
+      ],
+      "Entries": {
+        "Condition": "SEASON summer, DAY_OF_MONTH 11"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Haley",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.HaleyJellies"
+      ],
+      "Entries": {
+        "Condition": "SEASON summer, DAY_OF_MONTH 28"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Haley",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.HaleyFair"
+      ],
+      "Entries": {
+        "Condition": "SEASON fall, DAY_OF_MONTH 16"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Haley",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.HaleySpirit"
+      ],
+      "Entries": {
+        "Condition": "SEASON fall, DAY_OF_MONTH 27"
+      },
+      "When": {
+        "DisableForSpiritsEve": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Haley",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.HaleyIceFestival"
+      ],
+      "Entries": {
+        "Condition": "SEASON winter, DAY_OF_MONTH 8"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Haley",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.HaleyWinterStar"
+      ],
+      "Entries": {
+        "Condition": "SEASON winter, DAY_OF_MONTH 25"
+      }
+    }
+  ]
+}

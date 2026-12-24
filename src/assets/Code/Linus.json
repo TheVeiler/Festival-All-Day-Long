@@ -1,0 +1,31 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Linus",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.LinusFlowerDance"
+      ],
+      "Entries": {
+        "Condition": "SEASON spring, DAY_OF_MONTH 24"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "Linus",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.LinusSpirit"
+      ],
+      "Entries": {
+        "Condition": "SEASON fall, DAY_OF_MONTH 27"
+      },
+      "When": {
+        "DisableForSpiritsEve": false
+      }
+    }
+  ]
+}
