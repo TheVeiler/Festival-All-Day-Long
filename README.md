@@ -34,7 +34,7 @@ You can also toggle Spirit's Eve separately, in case you don't want Pelican Town
 ### Settings
 
 - **EnableMod**: If set to `false`, the mod is disabled and Seasonal Cute Characters will work normally.
-- **DisableForSpiritsEve**: If set to `true`, NPCs will *not* wear their Spirit's Eve costumes all day (useful if you want to keep things somewhat normal before the festival).
+- **DisableForSpiritsEve**: If set to `true`, NPCs will _not_ wear their Spirit's Eve costumes all day (useful if you want to keep things somewhat normal before the festival).
 - **EnableAerobics**: If set to `true`, Caroline, Emily, Jodi, Marnie, and Robin will wear their workout outfits all day on aerobics days, not just during class.
 
 ### Compatibility
@@ -48,3 +48,7 @@ Compatibility is not guaranteed if you use mods that alter:
 - **Festival dates**: Outfits are triggered based on the vanilla `SEASON` and `DAY_OF_MONTH` tokens.
 - **Aerobics days**: Workout outfits only trigger on non-festival Tuesdays (though you can disable this feature in the config).
 - **Weather**: The aerobics outfits only activate during sunny, windy, or snowy weather and do not check for custom weather IDs (again, this can be disabled in the config).
+
+### Source code
+
+[Check on GitHub](https://github.com/TheVeiler/Festival-All-Day-Long)
