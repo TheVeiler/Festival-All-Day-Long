@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$ROOT_DIR/.."
+
 RAR_BIN="/e/winrar/Rar.exe" # Path to WINRAR executable
 if [[ ! -f "$RAR_BIN" ]]; then
     echo "[ERROR] Incorrect WinRAR path." >&2
@@ -21,13 +24,13 @@ if [[ -z "$NAME" || -z "$VERSION" ]]; then
 fi
 
 TARGET_DIR="${NAME}_v${VERSION}"
-if [[ -f "${TARGET_DIR}.rar" ]]; then
+if [[ -f "./releases/${TARGET_DIR}.rar" ]]; then
     echo "[ERROR] A release already exists in version $VERSION. Please update version." >&2
     exit 1
 fi
 
 cp -r "./src" "./$TARGET_DIR"
-"$RAR_BIN" a -r "./${TARGET_DIR}.rar" "./$TARGET_DIR" > ./logs.txt
+"$RAR_BIN" a -r "./releases/${TARGET_DIR}.rar" "./$TARGET_DIR" > ./logs.txt
 rm -rf "./$TARGET_DIR"
 
 git add .
