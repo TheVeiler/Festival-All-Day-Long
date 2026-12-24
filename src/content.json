@@ -7,12 +7,12 @@
       "Default": "true"
     },
     "DisableForSpiritsEve": {
-      "Description": "Disable this mod for Spirit's Eve",
+      "Description": "NPCs will _not_ wear their Spirit's Eve costumes all day",
       "AllowValues": "true, false",
       "Default": "true"
     },
     "EnableAerobics": {
-      "Description": "Let the aerobics participants wear their sport outfit all the day when applicable (usually, on non-rainy Tuesdays)",
+      "Description": "Caroline, Emily, Jodi, Marnie, and Robin will wear their workout outfits all day on aerobics days, not just during class.",
       "AllowValues": "true, false",
       "Default": "false"
     }

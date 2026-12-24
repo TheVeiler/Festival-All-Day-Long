@@ -1,10 +1,10 @@
 {
   "Name": "Festival All Day Long - Add-on for Seasonal Cute Characters",
   "Author": "theveiler",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "Description": "An add-on for Seasonal Cute Characters that lets NPCs wear their festival outfits all day long (from 6:00 AM to 2:00 AM) whenever applicable.",
   "UniqueID": "theveiler.FestivalAllDayLong",
-  "UpdateKeys": ["Nexus:????"],
+  "UpdateKeys": ["Nexus:57666"],
   "ContentPackFor": {
     "UniqueID": "Pathoschild.ContentPatcher"
   },

@@ -6,8 +6,6 @@ An add-on for Seasonal Cute Characters that lets NPCs wear their festival outfit
 
 ### Mandatory
 
-- [SMAPI - Stardew Modding API](https://www.nexusmods.com/stardewvalley/mods/2400) - tested with v4.5.2
-- [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915) - tested with v2.9.1
 - [Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450) - tested with v6.1.4
 - [Cross-Mod Compatibility Tokens (CMCT)](https://www.nexusmods.com/stardewvalley/mods/28284) - tested with v1.1.2
 
@@ -30,6 +28,13 @@ And thanks to everyone reading this; having people check out my mods means a lot
 Ever noticed how NPCs wear their normal seasonal outfits before and after a festival? With this mod, they will wear their festival outfits all day, from 6:00 AM to 2:00 AM! Now they actually realize it's the Egg Festival, Flower Dance, Luau, Dance of the Moonlight Jellies, Stardew Valley Fair, Spirit's Eve, Festival of Ice, or Feast of the Winter Star, and get dressed accordingly as soon as they wake up!
 
 You can also toggle Spirit's Eve separately, in case you don't want Pelican Town turning into a Michael Jackson music video. There is also an option for the aerobics group, if you prefer Jodi doing her household chores all sweaty (no kink-shaming here).
+
+**Note :** For some reason, Shane may trigger warnings in the SMAPI console. You can safely ignore these warnings as long as he is wearing the right outfit, but if you notice any in-game weirdness, please let me know!
+
+## Installation
+
+1. Unzip the mod folder into *Stardew Valley/Mods*.
+2. Run the game using **SMAPI**.
 
 ### Settings
 
