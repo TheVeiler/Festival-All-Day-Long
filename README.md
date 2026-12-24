@@ -1,1 +1,50 @@
 # Festival All Day Long - Add-on for Seasonal Cute Characters
+
+An add-on for Seasonal Cute Characters that lets NPCs wear their festival outfits all day long (from 6:00 AM to 2:00 AM) whenever applicable.
+
+## Requirements
+
+### Mandatory
+
+- [SMAPI - Stardew Modding API](https://www.nexusmods.com/stardewvalley/mods/2400) - tested with v4.5.2
+- [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915) - tested with v2.9.1
+- [Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450) - tested with v6.1.4
+- [Cross-Mod Compatibility Tokens (CMCT)](https://www.nexusmods.com/stardewvalley/mods/28284) - tested with v1.1.2
+
+### Optional
+
+- [Generic Mod Config Menu (GMCM)](https://www.nexusmods.com/stardewvalley/mods/5098) - tested with v1.16.0
+
+## Permissions and credits
+
+You are free to do whatever you want with this mod, as long as you credit me as the original author.
+
+Thanks to Poltergeister and everyone who contributed in any way to Seasonal Cute Characters. It is such a lovely mod that it feels impossible to play without it.
+
+Thanks to ConcernedApe for creating Stardew Valley in the first place - truly one of the best games ever made.
+
+And thanks to everyone reading this; having people check out my mods means a lot to me.
+
+## Description
+
+Ever noticed how NPCs wear their normal seasonal outfits before and after a festival? With this mod, they will wear their festival outfits all day, from 6:00 AM to 2:00 AM! Now they actually realize it's the Egg Festival, Flower Dance, Luau, Dance of the Moonlight Jellies, Stardew Valley Fair, Spirit's Eve, Festival of Ice, or Feast of the Winter Star, and get dressed accordingly as soon as they wake up!
+
+You can also toggle Spirit's Eve separately, in case you don't want Pelican Town turning into a Michael Jackson music video. There is also an option for the aerobics group, if you prefer Jodi doing her household chores all sweaty (no kink-shaming here).
+
+### Settings
+
+- **EnableMod**: If set to `false`, the mod is disabled and Seasonal Cute Characters will work normally.
+- **DisableForSpiritsEve**: If set to `true`, NPCs will *not* wear their Spirit's Eve costumes all day (useful if you want to keep things somewhat normal before the festival).
+- **EnableAerobics**: If set to `true`, Caroline, Emily, Jodi, Marnie, and Robin will wear their workout outfits all day on aerobics days, not just during class.
+
+### Compatibility
+
+In general, non-vanilla NPCs with festival outfits are not affected by this add-on. This includes characters from major expansions like **Stardew Valley Expanded** or **East Scarp** even though they are supported by **Seasonal Cute Characters**. If there is enough interest, I may add support for them in a future update.
+
+For custom NPCs, you can copy and edit the included template files by replacing "NPC" with your character's internal name. You will also need to add them to config.json.
+
+Compatibility is not guaranteed if you use mods that alter:
+
+- **Festival dates**: Outfits are triggered based on the vanilla `SEASON` and `DAY_OF_MONTH` tokens.
+- **Aerobics days**: Workout outfits only trigger on non-festival Tuesdays (though you can disable this feature in the config).
+- **Weather**: The aerobics outfits only activate during sunny, windy, or snowy weather and do not check for custom weather IDs (again, this can be disabled in the config).

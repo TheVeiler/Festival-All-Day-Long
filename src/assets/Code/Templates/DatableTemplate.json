@@ -1,0 +1,103 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "NPC",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.NPCEggFest"
+      ],
+      "Entries": {
+        "Condition": "SEASON spring, DAY_OF_MONTH 13"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "NPC",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.NPCFlowerDance"
+      ],
+      "Entries": {
+        "Condition": "SEASON spring, DAY_OF_MONTH 24"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "NPC",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.NPCLuau"
+      ],
+      "Entries": {
+        "Condition": "SEASON summer, DAY_OF_MONTH 11"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "NPC",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.NPCJellies"
+      ],
+      "Entries": {
+        "Condition": "SEASON summer, DAY_OF_MONTH 28"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "NPC",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.NPCFair"
+      ],
+      "Entries": {
+        "Condition": "SEASON fall, DAY_OF_MONTH 16"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "NPC",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.NPCSpirit"
+      ],
+      "Entries": {
+        "Condition": "SEASON fall, DAY_OF_MONTH 27"
+      },
+      "When": {
+        "DisableForSpiritsEve": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "NPC",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.NPCIceFestival"
+      ],
+      "Entries": {
+        "Condition": "SEASON winter, DAY_OF_MONTH 8"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": [
+        "NPC",
+        "Appearance",
+        "Poltergeister.SeasonalCuteCharacters.NPCWinterStar"
+      ],
+      "Entries": {
+        "Condition": "SEASON winter, DAY_OF_MONTH 25"
+      }
+    }
+  ]
+}
