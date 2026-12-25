@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Sandy",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.SandyFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Sandy",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.SandySpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["Sandy", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.SandyFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.SandySpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]

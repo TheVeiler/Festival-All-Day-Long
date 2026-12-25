@@ -3,97 +3,32 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Penny",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.PennyEggFest"
-      ],
-      "Entries": {
-        "Condition": "{{EggFest}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Penny",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.PennyFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Penny",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.PennyLuau"
-      ],
-      "Entries": {
-        "Condition": "{{Luau}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Penny",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.PennyJellies"
-      ],
-      "Entries": {
-        "Condition": "{{Jellies}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Penny",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.PennyFair"
-      ],
-      "Entries": {
-        "Condition": "{{Fair}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Penny",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.PennySpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Penny",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.PennyIceFestival"
-      ],
-      "Entries": {
-        "Condition": "{{IceFestival}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Penny",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.PennyWinterStar"
-      ],
-      "Entries": {
-        "Condition": "{{WinterStar}}"
+      "TargetField": ["Penny", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.PennyEggFest": {
+          "Condition": "{{EggFest}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.PennyFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.PennyLuau": {
+          "Condition": "{{Luau}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.PennyJellies": {
+          "Condition": "{{Jellies}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.PennyFair": {
+          "Condition": "{{Fair}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.PennySpirit": {
+          "Condition": "{{SpiritsEve}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.PennyIceFestival": {
+          "Condition": "{{IceFestival}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.PennyWinterStar": {
+          "Condition": "{{WinterStar}}"
+        }
       }
     }
   ]

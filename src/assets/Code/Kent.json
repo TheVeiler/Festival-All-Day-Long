@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Kent",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.KentFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Kent",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.KentSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["Kent", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.KentFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.KentSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]

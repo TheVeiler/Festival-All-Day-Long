@@ -3,38 +3,18 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Caroline",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.CarolineFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Caroline",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.CarolineSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
-      }
-    },
+      "TargetField": ["Caroline", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.CarolineFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.CarolineSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        },
 
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Caroline",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.CarolineAerobics"
-      ],
-      "Entries": {
-        "Condition": "{{AerobicsClass}}"
+        "Poltergeister.SeasonalCuteCharacters.CarolineAerobics": {
+          "Condition": "{{AerobicsClass}}"
+        }
       }
     }
   ]

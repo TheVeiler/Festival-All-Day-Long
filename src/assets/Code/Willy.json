@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Willy",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.WillyFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Willy",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.WillySpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["Willy", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.WillyFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.WillySpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]

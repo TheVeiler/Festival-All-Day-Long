@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Clint",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.ClintFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Clint",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.ClintSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["Clint", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.ClintFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.ClintSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]

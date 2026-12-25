@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "NPC",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.NPCFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "NPC",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.NPCSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["NPC", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.NPCFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.NPCSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]

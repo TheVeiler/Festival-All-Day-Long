@@ -3,97 +3,32 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Shane",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.ShaneEggFest"
-      ],
-      "Entries": {
-        "Condition": "{{EggFest}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Shane",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.ShaneFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Shane",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.ShaneLuau"
-      ],
-      "Entries": {
-        "Condition": "{{Luau}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Shane",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.ShaneJellies"
-      ],
-      "Entries": {
-        "Condition": "{{Jellies}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Shane",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.ShaneFair"
-      ],
-      "Entries": {
-        "Condition": "{{Fair}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Shane",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.ShaneSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Shane",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.ShaneIceFestival"
-      ],
-      "Entries": {
-        "Condition": "{{IceFestival}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Shane",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.ShaneWinterStar"
-      ],
-      "Entries": {
-        "Condition": "{{WinterStar}}"
+      "TargetField": ["Shane", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.ShaneEggFest": {
+          "Condition": "{{EggFest}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.ShaneFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.ShaneLuau": {
+          "Condition": "{{Luau}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.ShaneJellies": {
+          "Condition": "{{Jellies}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.ShaneFair": {
+          "Condition": "{{Fair}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.ShaneSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.ShaneIceFestival": {
+          "Condition": "{{IceFestival}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.ShaneWinterStar": {
+          "Condition": "{{WinterStar}}"
+        }
       }
     }
   ]

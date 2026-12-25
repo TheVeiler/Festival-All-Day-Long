@@ -3,97 +3,32 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Alex",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.AlexEggFest"
-      ],
-      "Entries": {
-        "Condition": "{{EggFest}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Alex",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.AlexFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Alex",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.AlexLuau"
-      ],
-      "Entries": {
-        "Condition": "{{Luau}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Alex",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.AlexJellies"
-      ],
-      "Entries": {
-        "Condition": "{{Jellies}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Alex",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.AlexFair"
-      ],
-      "Entries": {
-        "Condition": "{{Fair}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Alex",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.AlexSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Alex",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.AlexIceFestival"
-      ],
-      "Entries": {
-        "Condition": "{{IceFestival}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Alex",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.AlexWinterStar"
-      ],
-      "Entries": {
-        "Condition": "{{WinterStar}}"
+      "TargetField": ["Alex", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.AlexEggFest": {
+          "Condition": "{{EggFest}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.AlexFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.AlexLuau": {
+          "Condition": "{{Luau}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.AlexJellies": {
+          "Condition": "{{Jellies}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.AlexFair": {
+          "Condition": "{{Fair}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.AlexSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.AlexIceFestival": {
+          "Condition": "{{IceFestival}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.AlexWinterStar": {
+          "Condition": "{{WinterStar}}"
+        }
       }
     }
   ]

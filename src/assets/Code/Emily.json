@@ -3,110 +3,36 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Emily",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.EmilyEggFest"
-      ],
-      "Entries": {
-        "Condition": "{{EggFest}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Emily",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.EmilyFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Emily",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.EmilyLuau"
-      ],
-      "Entries": {
-        "Condition": "{{Luau}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Emily",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.EmilyJellies"
-      ],
-      "Entries": {
-        "Condition": "{{Jellies}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Emily",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.EmilyFair"
-      ],
-      "Entries": {
-        "Condition": "{{Fair}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Emily",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.EmilySpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Emily",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.EmilyIceFestival"
-      ],
-      "Entries": {
-        "Condition": "{{IceFestival}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Emily",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.EmilyWinterStar"
-      ],
-      "Entries": {
-        "Condition": "{{WinterStar}}"
-      }
-    },
+      "TargetField": ["Emily", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.EmilyEggFest": {
+          "Condition": "{{EggFest}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.EmilyFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.EmilyLuau": {
+          "Condition": "{{Luau}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.EmilyJellies": {
+          "Condition": "{{Jellies}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.EmilyFair": {
+          "Condition": "{{Fair}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.EmilySpirit": {
+          "Condition": "{{SpiritsEve}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.EmilyIceFestival": {
+          "Condition": "{{IceFestival}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.EmilyWinterStar": {
+          "Condition": "{{WinterStar}}"
+        },
 
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Emily",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.EmilyAerobics"
-      ],
-      "Entries": {
-        "Condition": "{{AerobicsClass}}"
+        "Poltergeister.SeasonalCuteCharacters.EmilyAerobics": {
+          "Condition": "{{AerobicsClass}}"
+        }
       }
     }
   ]

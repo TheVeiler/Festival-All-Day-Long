@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Linus",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.LinusFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Linus",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.LinusSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["Linus", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.LinusFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.LinusSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]

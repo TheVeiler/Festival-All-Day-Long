@@ -3,97 +3,32 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Maru",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.MaruEggFest"
-      ],
-      "Entries": {
-        "Condition": "{{EggFest}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Maru",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.MaruFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Maru",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.MaruLuau"
-      ],
-      "Entries": {
-        "Condition": "{{Luau}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Maru",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.MaruJellies"
-      ],
-      "Entries": {
-        "Condition": "{{Jellies}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Maru",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.MaruFair"
-      ],
-      "Entries": {
-        "Condition": "{{Fair}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Maru",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.MaruSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Maru",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.MaruIceFestival"
-      ],
-      "Entries": {
-        "Condition": "{{IceFestival}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Maru",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.MaruWinterStar"
-      ],
-      "Entries": {
-        "Condition": "{{WinterStar}}"
+      "TargetField": ["Maru", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.MaruEggFest": {
+          "Condition": "{{EggFest}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.MaruFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.MaruLuau": {
+          "Condition": "{{Luau}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.MaruJellies": {
+          "Condition": "{{Jellies}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.MaruFair": {
+          "Condition": "{{Fair}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.MaruSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.MaruIceFestival": {
+          "Condition": "{{IceFestival}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.MaruWinterStar": {
+          "Condition": "{{WinterStar}}"
+        }
       }
     }
   ]

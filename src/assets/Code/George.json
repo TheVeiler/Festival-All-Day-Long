@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "George",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.GeorgeFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "George",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.GeorgeSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["George", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.GeorgeFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.GeorgeSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]

@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Leo",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.LeoFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Leo",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.LeoSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["Leo", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.LeoFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.LeoSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]

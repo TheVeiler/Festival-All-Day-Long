@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Pam",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.PamFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Pam",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.PamSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["Pam", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.PamFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.PamSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]

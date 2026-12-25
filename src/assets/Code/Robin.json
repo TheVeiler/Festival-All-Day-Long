@@ -3,38 +3,18 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Robin",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.RobinFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Robin",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.RobinSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
-      }
-    },
+      "TargetField": ["Robin", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.RobinFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.RobinSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        },
 
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Robin",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.RobinAerobics"
-      ],
-      "Entries": {
-        "Condition": "{{AerobicsClass}}"
+        "Poltergeister.SeasonalCuteCharacters.RobinAerobics": {
+          "Condition": "{{AerobicsClass}}"
+        }
       }
     }
   ]

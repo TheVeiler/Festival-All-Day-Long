@@ -3,13 +3,11 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Marlon",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.MarlonFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
+      "TargetField": ["Marlon", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.MarlonFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        }
       }
     }
   ]

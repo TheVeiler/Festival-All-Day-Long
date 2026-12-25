@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Evelyn",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.EvelynFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Evelyn",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.EvelynSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["Evelyn", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.EvelynFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.EvelynSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]

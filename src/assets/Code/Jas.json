@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Jas",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.JasFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Jas",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.JasSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["Jas", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.JasFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.JasSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]

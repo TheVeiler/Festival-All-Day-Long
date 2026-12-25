@@ -30,11 +30,18 @@ if [[ -f "./releases/${TARGET_DIR}.rar" ]]; then
 fi
 
 cp -r "./src" "./$TARGET_DIR"
+rm "./$TARGET_DIR/config.json"
+mv -uv "./$TARGET_DIR/config_default.json" "./$TARGET_DIR/config.json"
 "$RAR_BIN" a -r "./releases/${TARGET_DIR}.rar" "./$TARGET_DIR" > ./logs.txt
 rm -rf "./$TARGET_DIR"
 
 git add .
 git commit -m "Release ${TARGET_DIR}"
-git push
+git push origin develop
+git checkout main
+git pull origin main
+git merge develop
+git push origin main
+git checkout develop
 
 echo "Done!"

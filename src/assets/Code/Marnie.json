@@ -3,38 +3,18 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Marnie",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.MarnieFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Marnie",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.MarnieSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
-      }
-    },
+      "TargetField": ["Marnie", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.MarnieFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.MarnieSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        },
 
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Marnie",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.MarnieAerobics"
-      ],
-      "Entries": {
-        "Condition": "{{AerobicsClass}}"
+        "Poltergeister.SeasonalCuteCharacters.MarnieAerobics": {
+          "Condition": "{{AerobicsClass}}"
+        }
       }
     }
   ]

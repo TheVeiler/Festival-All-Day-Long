@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Gunther",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.GuntherFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Gunther",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.GuntherSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["Gunther", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.GuntherFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.GuntherSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]

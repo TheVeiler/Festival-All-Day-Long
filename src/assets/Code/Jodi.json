@@ -3,38 +3,18 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Jodi",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.JodiFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Jodi",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.JodiSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
-      }
-    },
+      "TargetField": ["Jodi", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.JodiFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.JodiSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        },
 
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Jodi",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.JodiAerobics"
-      ],
-      "Entries": {
-        "Condition": "{{AerobicsClass}}"
+        "Poltergeister.SeasonalCuteCharacters.JodiAerobics": {
+          "Condition": "{{AerobicsClass}}"
+        }
       }
     }
   ]

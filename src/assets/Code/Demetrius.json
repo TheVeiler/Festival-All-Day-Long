@@ -3,25 +3,14 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": [
-        "Demetrius",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.DemetriusFlowerDance"
-      ],
-      "Entries": {
-        "Condition": "{{FlowerDance}}"
-      }
-    },
-    {
-      "Action": "EditData",
-      "Target": "Data/Characters",
-      "TargetField": [
-        "Demetrius",
-        "Appearance",
-        "Poltergeister.SeasonalCuteCharacters.DemetriusSpirit"
-      ],
-      "Entries": {
-        "Condition": "{{SpiritsEve}}"
+      "TargetField": ["Demetrius", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteCharacters.DemetriusFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteCharacters.DemetriusSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
       }
     }
   ]
