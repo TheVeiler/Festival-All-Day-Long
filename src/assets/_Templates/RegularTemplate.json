@@ -1,0 +1,17 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["NPC", "Appearance"],
+      "Fields": {
+        "mod_unique_id.NPCFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "mod_unique_id.NPCSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
+      }
+    }
+  ]
+}

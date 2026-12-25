@@ -1,0 +1,17 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Eloise", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteSpritesES.EloiseFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteSpritesES.EloiseSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
+      }
+    }
+  ]
+}

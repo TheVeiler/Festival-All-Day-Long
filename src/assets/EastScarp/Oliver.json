@@ -1,0 +1,17 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["OliverK", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteSpritesES.OliverFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteSpritesES.OliverSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
+      }
+    }
+  ]
+}

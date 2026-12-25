@@ -1,5 +1,5 @@
 {
   "EnableMod": "true",
-  "DisableForSpiritsEve": "true",
-  "EnableAerobics": "false"
+  "DisableForSpiritsEve": "false",
+  "EnableAerobics": "true"
 }

@@ -3,12 +3,12 @@
     {
       "Action": "EditData",
       "Target": "Data/Characters",
-      "TargetField": ["NPC", "Appearance"],
+      "TargetField": ["Jacob", "Appearance"],
       "Fields": {
-        "Poltergeister.SeasonalCuteCharacters.NPCFlowerDance": {
+        "Poltergeister.SeasonalCuteSpritesES.JacobFlowerDance": {
           "Condition": "{{FlowerDance}}"
         },
-        "Poltergeister.SeasonalCuteCharacters.NPCSpirit": {
+        "Poltergeister.SeasonalCuteSpritesES.JacobSpirit": {
           "Condition": "{{SpiritsEve}}"
         }
       }

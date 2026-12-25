@@ -14,6 +14,10 @@
       "IsRequired": true
     },
     {
+      "UniqueID": "Poltergeister.SeasonalCuteSpritesES",
+      "IsRequired": false
+    },
+    {
       "UniqueID": "Spiderbuttons.CMCT",
       "IsRequired": true
     }

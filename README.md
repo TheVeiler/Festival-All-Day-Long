@@ -60,7 +60,16 @@ Compatibility is not guaranteed with mods that alter:
 
 - Fix Shane console warnings
 - Add support for Candidate Pajamas
-- Add support for SVE & East Scarp
+- Add support for SVE
+- Fix characters not showing correct outfit in profile menu
+
+#### 1.1.2
+
+- Added support for East Scarp characters
+
+#### 1.1.1
+
+- Refactored code to use `Fields` instead of `Entries`, as recommended by Content Patcher's documentation
 
 #### 1.1.0
 

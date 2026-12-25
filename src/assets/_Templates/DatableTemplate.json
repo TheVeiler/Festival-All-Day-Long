@@ -5,28 +5,28 @@
       "Target": "Data/Characters",
       "TargetField": ["NPC", "Appearance"],
       "Fields": {
-        "Poltergeister.SeasonalCuteCharacters.NPCEggFest": {
+        "mod_unique_id.NPCEggFest": {
           "Condition": "{{EggFest}}"
         },
-        "Poltergeister.SeasonalCuteCharacters.NPCFlowerDance": {
+        "mod_unique_id.NPCFlowerDance": {
           "Condition": "{{FlowerDance}}"
         },
-        "Poltergeister.SeasonalCuteCharacters.NPCLuau": {
+        "mod_unique_id.NPCLuau": {
           "Condition": "{{Luau}}"
         },
-        "Poltergeister.SeasonalCuteCharacters.NPCJellies": {
+        "mod_unique_id.NPCJellies": {
           "Condition": "{{Jellies}}"
         },
-        "Poltergeister.SeasonalCuteCharacters.NPCFair": {
+        "mod_unique_id.NPCFair": {
           "Condition": "{{Fair}}"
         },
-        "Poltergeister.SeasonalCuteCharacters.NPCSpirit": {
+        "mod_unique_id.NPCSpirit": {
           "Condition": "{{SpiritsEve}}"
         },
-        "Poltergeister.SeasonalCuteCharacters.NPCIceFestival": {
+        "mod_unique_id.NPCIceFestival": {
           "Condition": "{{IceFestival}}"
         },
-        "Poltergeister.SeasonalCuteCharacters.NPCWinterStar": {
+        "mod_unique_id.NPCWinterStar": {
           "Condition": "{{WinterStar}}"
         }
       }
