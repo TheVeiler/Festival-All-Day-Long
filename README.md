@@ -17,9 +17,9 @@ An add-on for Seasonal Cute Characters that lets NPCs wear their festival outfit
 
 You are free to do whatever you want with this mod, as long as you credit me as the original author.
 
-Thanks to Poltergeister and everyone who contributed in any way to Seasonal Cute Characters. It is such a lovely mod that it feels impossible to play without it.
+Thanks to Poltergeister and everyone who contributed in any way to **Seasonal Cute Characters**. It is such a lovely mod that it feels impossible to play without it.
 
-Thanks to ConcernedApe for creating Stardew Valley in the first place - truly one of the best games ever made.
+Thanks to ConcernedApe for creating **Stardew Valley** in the first place - truly one of the best games ever made.
 
 And thanks to everyone reading this; having people check out my mods means a lot to me.
 
