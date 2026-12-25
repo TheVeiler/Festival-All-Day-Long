@@ -44,15 +44,14 @@ You can also toggle Spirit's Eve separately, in case you don't want Pelican Town
 
 ### Compatibility
 
-In general, non-vanilla NPCs with festival outfits are not affected by this add-on. This includes characters from major expansions like **Stardew Valley Expanded** or **East Scarp** even though they are supported by **Seasonal Cute Characters**. If there is enough interest, I may add support for them in a future update.
+Currently, **Festival All Day Long** only affects vanilla NPCs. I might add support for major mods like **Stardew Valley Expanded** or **East Scarp** in a future update if this is asked for.
 
-For custom NPCs, you can copy and edit the included template files by replacing "NPC" with your character's internal name. You will also need to add them to config.json.
+If you want to make support for your custom NPCs, you can copy and edit the included template file by replacing "NPC" with your character's internal name. You'll also have to update config.json.
 
-Compatibility is not guaranteed if you use mods that alter:
-
+Compatibility is not guaranteed with mods that alter:
 - **Festival dates**: Outfits are triggered based on the vanilla `SEASON` and `DAY_OF_MONTH` tokens.
 - **Aerobics days**: Workout outfits only trigger on non-festival Tuesdays (though you can disable this feature in the config).
-- **Weather**: The aerobics outfits only activate during sunny, windy, or snowy weather and do not check for custom weather IDs (again, this can be disabled in the config).
+- **Weather**: Workout outfits only trigger during sunny, windy, or snowy weather, ignoring custom weather IDs (again, this can be disabled in the config).
 
 ### Source code
 
