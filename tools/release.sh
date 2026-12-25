@@ -36,7 +36,7 @@ mv -uv "./$TARGET_DIR/config_default.json" "./$TARGET_DIR/config.json"
 rm -rf "./$TARGET_DIR"
 
 git add .
-git commit -m "Release ${TARGET_DIR}"
+git commit -m "Release ${VERSION}"
 git push origin develop
 git checkout main
 git pull origin main
