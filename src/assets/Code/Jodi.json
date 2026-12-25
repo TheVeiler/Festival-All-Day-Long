@@ -9,7 +9,7 @@
         "Poltergeister.SeasonalCuteCharacters.JodiFlowerDance"
       ],
       "Entries": {
-        "Condition": "SEASON spring, DAY_OF_MONTH 24"
+        "Condition": "{{FlowerDance}}"
       }
     },
     {
@@ -21,13 +21,10 @@
         "Poltergeister.SeasonalCuteCharacters.JodiSpirit"
       ],
       "Entries": {
-        "Condition": "SEASON fall, DAY_OF_MONTH 27"
-      },
-      "When": {
-        "DisableForSpiritsEve": false
+        "Condition": "{{SpiritsEve}}"
       }
     },
-    
+
     {
       "Action": "EditData",
       "Target": "Data/Characters",
@@ -37,11 +34,7 @@
         "Poltergeister.SeasonalCuteCharacters.JodiAerobics"
       ],
       "Entries": {
-        "Condition": "DAY_OF_WEEK Tuesday, WEATHER Town Sun Wind Snow, !IS_FESTIVAL_DAY Any"
-      },
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, ExtraOutfitsEnabled": true,
-        "EnableAerobics": true
+        "Condition": "{{AerobicsClass}}"
       }
     }
   ]

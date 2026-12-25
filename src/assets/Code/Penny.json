@@ -9,7 +9,7 @@
         "Poltergeister.SeasonalCuteCharacters.PennyEggFest"
       ],
       "Entries": {
-        "Condition": "SEASON spring, DAY_OF_MONTH 13"
+        "Condition": "{{EggFest}}"
       }
     },
     {
@@ -21,7 +21,7 @@
         "Poltergeister.SeasonalCuteCharacters.PennyFlowerDance"
       ],
       "Entries": {
-        "Condition": "SEASON spring, DAY_OF_MONTH 24"
+        "Condition": "{{FlowerDance}}"
       }
     },
     {
@@ -33,7 +33,7 @@
         "Poltergeister.SeasonalCuteCharacters.PennyLuau"
       ],
       "Entries": {
-        "Condition": "SEASON summer, DAY_OF_MONTH 11"
+        "Condition": "{{Luau}}"
       }
     },
     {
@@ -45,7 +45,7 @@
         "Poltergeister.SeasonalCuteCharacters.PennyJellies"
       ],
       "Entries": {
-        "Condition": "SEASON summer, DAY_OF_MONTH 28"
+        "Condition": "{{Jellies}}"
       }
     },
     {
@@ -57,7 +57,7 @@
         "Poltergeister.SeasonalCuteCharacters.PennyFair"
       ],
       "Entries": {
-        "Condition": "SEASON fall, DAY_OF_MONTH 16"
+        "Condition": "{{Fair}}"
       }
     },
     {
@@ -69,10 +69,7 @@
         "Poltergeister.SeasonalCuteCharacters.PennySpirit"
       ],
       "Entries": {
-        "Condition": "SEASON fall, DAY_OF_MONTH 27"
-      },
-      "When": {
-        "DisableForSpiritsEve": false
+        "Condition": "{{SpiritsEve}}"
       }
     },
     {
@@ -84,7 +81,7 @@
         "Poltergeister.SeasonalCuteCharacters.PennyIceFestival"
       ],
       "Entries": {
-        "Condition": "SEASON winter, DAY_OF_MONTH 8"
+        "Condition": "{{IceFestival}}"
       }
     },
     {
@@ -96,7 +93,7 @@
         "Poltergeister.SeasonalCuteCharacters.PennyWinterStar"
       ],
       "Entries": {
-        "Condition": "SEASON winter, DAY_OF_MONTH 25"
+        "Condition": "{{WinterStar}}"
       }
     }
   ]

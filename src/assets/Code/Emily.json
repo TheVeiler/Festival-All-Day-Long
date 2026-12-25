@@ -9,7 +9,7 @@
         "Poltergeister.SeasonalCuteCharacters.EmilyEggFest"
       ],
       "Entries": {
-        "Condition": "SEASON spring, DAY_OF_MONTH 13"
+        "Condition": "{{EggFest}}"
       }
     },
     {
@@ -21,7 +21,7 @@
         "Poltergeister.SeasonalCuteCharacters.EmilyFlowerDance"
       ],
       "Entries": {
-        "Condition": "SEASON spring, DAY_OF_MONTH 24"
+        "Condition": "{{FlowerDance}}"
       }
     },
     {
@@ -33,7 +33,7 @@
         "Poltergeister.SeasonalCuteCharacters.EmilyLuau"
       ],
       "Entries": {
-        "Condition": "SEASON summer, DAY_OF_MONTH 11"
+        "Condition": "{{Luau}}"
       }
     },
     {
@@ -45,7 +45,7 @@
         "Poltergeister.SeasonalCuteCharacters.EmilyJellies"
       ],
       "Entries": {
-        "Condition": "SEASON summer, DAY_OF_MONTH 28"
+        "Condition": "{{Jellies}}"
       }
     },
     {
@@ -57,7 +57,7 @@
         "Poltergeister.SeasonalCuteCharacters.EmilyFair"
       ],
       "Entries": {
-        "Condition": "SEASON fall, DAY_OF_MONTH 16"
+        "Condition": "{{Fair}}"
       }
     },
     {
@@ -69,10 +69,7 @@
         "Poltergeister.SeasonalCuteCharacters.EmilySpirit"
       ],
       "Entries": {
-        "Condition": "SEASON fall, DAY_OF_MONTH 27"
-      },
-      "When": {
-        "DisableForSpiritsEve": false
+        "Condition": "{{SpiritsEve}}"
       }
     },
     {
@@ -84,7 +81,7 @@
         "Poltergeister.SeasonalCuteCharacters.EmilyIceFestival"
       ],
       "Entries": {
-        "Condition": "SEASON winter, DAY_OF_MONTH 8"
+        "Condition": "{{IceFestival}}"
       }
     },
     {
@@ -96,10 +93,10 @@
         "Poltergeister.SeasonalCuteCharacters.EmilyWinterStar"
       ],
       "Entries": {
-        "Condition": "SEASON winter, DAY_OF_MONTH 25"
+        "Condition": "{{WinterStar}}"
       }
     },
-    
+
     {
       "Action": "EditData",
       "Target": "Data/Characters",
@@ -109,11 +106,7 @@
         "Poltergeister.SeasonalCuteCharacters.EmilyAerobics"
       ],
       "Entries": {
-        "Condition": "DAY_OF_WEEK Tuesday, WEATHER Town Sun Wind Snow, !IS_FESTIVAL_DAY Any"
-      },
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, ExtraOutfitsEnabled": true,
-        "EnableAerobics": true
+        "Condition": "{{AerobicsClass}}"
       }
     }
   ]

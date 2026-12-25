@@ -17,14 +17,120 @@
       "Default": "false"
     }
   },
+
+  "DynamicTokens": [
+    { "Name": "EggFest", "Value": false },
+    {
+      "Name": "EggFest",
+      "Value": "ANY \"SEASON spring, DAY_OF_MONTH 13\"",
+      "When": {
+        "EnableMod": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true
+      }
+    },
+
+    { "Name": "FlowerDance", "Value": false },
+    {
+      "Name": "FlowerDance",
+      "Value": "ANY \"SEASON spring, DAY_OF_MONTH 24\"",
+      "When": {
+        "EnableMod": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true
+      }
+    },
+
+    { "Name": "Luau", "Value": false },
+    {
+      "Name": "Luau",
+      "Value": "ANY \"SEASON summer, DAY_OF_MONTH 11\"",
+      "When": {
+        "EnableMod": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true
+      }
+    },
+
+    { "Name": "Jellies", "Value": false },
+    {
+      "Name": "Jellies",
+      "Value": "ANY \"SEASON summer, DAY_OF_MONTH 28\"",
+      "When": {
+        "EnableMod": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true
+      }
+    },
+
+    { "Name": "Fair", "Value": false },
+    {
+      "Name": "Fair",
+      "Value": "ANY \"SEASON fall, DAY_OF_MONTH 16\"",
+      "When": {
+        "EnableMod": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true
+      }
+    },
+
+    { "Name": "SpiritsEve", "Value": false },
+    {
+      "Name": "SpiritsEve",
+      "Value": "ANY \"SEASON fall, DAY_OF_MONTH 27\"",
+      "When": {
+        "EnableMod": true,
+        "DisableForSpiritsEve": false,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true
+      }
+    },
+
+    { "Name": "IceFestival", "Value": false },
+    {
+      "Name": "IceFestival",
+      "Value": "ANY \"SEASON winter, DAY_OF_MONTH 8\"",
+      "When": {
+        "EnableMod": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true
+      }
+    },
+
+    { "Name": "WinterStar", "Value": false },
+    {
+      "Name": "WinterStar",
+      "Value": "ANY \"SEASON winter, DAY_OF_MONTH 25\"",
+      "When": {
+        "EnableMod": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true
+      }
+    },
+
+    {
+      "Name": "AerobicsClass",
+      "Value": false
+    },
+    {
+      "Name": "AerobicsClass",
+      "Value": "ANY \"DAY_OF_WEEK Tuesday, WEATHER Town Sun Wind Snow, !IS_FESTIVAL_DAY Any\" \"IS_EVENT 58\"",
+      "When": {
+        "EnableMod": true,
+        "EnableAerobics": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, ExtraOutfitsEnabled": true
+      }
+    },
+    {
+      "Name": "AerobicsClass",
+      "Value": "{{AerobicsClass}} \"IS_EVENT 3219874, LOCATION_NAME Target SeedShop\"", // Claire's 8 heart event
+      "When": {
+        "EnableMod": true,
+        "EnableAerobics": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, ExtraOutfitsEnabled": true,
+        "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true
+      }
+    }
+  ],
+
   "Changes": [
     {
       "LogName": "Abigail_Include",
       "Action": "Include",
       "FromFile": "assets/Code/Abigail.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterAbigail": true
       }
     },
@@ -33,8 +139,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Alex.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterAlex": true
       }
     },
@@ -43,8 +147,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Caroline.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterCaroline": true
       }
     },
@@ -53,8 +155,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Clint.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterClint": true
       }
     },
@@ -63,8 +163,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Demetrius.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterDemetrius": true
       }
     },
@@ -73,8 +171,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Elliott.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterElliott": true
       }
     },
@@ -83,8 +179,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Emily.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterEmily": true
       }
     },
@@ -93,8 +187,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Evelyn.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterEvelyn": true
       }
     },
@@ -103,8 +195,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/George.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterGeorge": true
       }
     },
@@ -113,8 +203,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Gunther.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterGunther": true,
         "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false
       }
@@ -124,8 +212,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Gus.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterGus": true
       }
     },
@@ -134,8 +220,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Haley.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterHaley": true
       }
     },
@@ -144,8 +228,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Harvey.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterHarvey": true
       }
     },
@@ -154,8 +236,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Jas.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterJas": true
       }
     },
@@ -164,8 +244,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Jodi.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterJodi": true
       }
     },
@@ -174,8 +252,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Kent.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterKent": true
       }
     },
@@ -184,8 +260,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Leah.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterLeah": true
       }
     },
@@ -194,8 +268,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Leo.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterLeo": true
       }
     },
@@ -204,8 +276,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Lewis.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterLewis": true
       }
     },
@@ -214,8 +284,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Linus.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterLinus": true
       }
     },
@@ -224,8 +292,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Marlon.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterMarlon": true,
         "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false
       }
@@ -235,8 +301,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Marnie.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterMarnie": true
       }
     },
@@ -245,8 +309,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Maru.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterMaru": true
       }
     },
@@ -255,8 +317,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Pam.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterPam": true
       }
     },
@@ -265,8 +325,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Penny.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterPenny": true
       }
     },
@@ -275,8 +333,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Pierre.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterPierre": true
       }
     },
@@ -285,8 +341,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Robin.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterRobin": true
       }
     },
@@ -295,8 +349,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Sam.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterSam": true
       }
     },
@@ -305,8 +357,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Sandy.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterSandy": true
       }
     },
@@ -315,8 +365,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Sebastian.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterSebastian": true
       }
     },
@@ -325,8 +373,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Shane.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterShane": true
       }
     },
@@ -335,8 +381,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Vincent.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterVincent": true
       }
     },
@@ -345,8 +389,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Willy.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterWilly": true
       }
     },
@@ -355,8 +397,6 @@
       "Action": "Include",
       "FromFile": "assets/Code/Wizard.json",
       "When": {
-        "EnableMod": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterWizard": true,
         "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false
       }

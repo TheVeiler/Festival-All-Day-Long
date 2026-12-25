@@ -9,7 +9,7 @@
         "Poltergeister.SeasonalCuteCharacters.JasFlowerDance"
       ],
       "Entries": {
-        "Condition": "SEASON spring, DAY_OF_MONTH 24"
+        "Condition": "{{FlowerDance}}"
       }
     },
     {
@@ -21,10 +21,7 @@
         "Poltergeister.SeasonalCuteCharacters.JasSpirit"
       ],
       "Entries": {
-        "Condition": "SEASON fall, DAY_OF_MONTH 27"
-      },
-      "When": {
-        "DisableForSpiritsEve": false
+        "Condition": "{{SpiritsEve}}"
       }
     }
   ]

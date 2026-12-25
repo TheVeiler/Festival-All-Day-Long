@@ -9,7 +9,7 @@
         "Poltergeister.SeasonalCuteCharacters.ShaneEggFest"
       ],
       "Entries": {
-        "Condition": "SEASON spring, DAY_OF_MONTH 13"
+        "Condition": "{{EggFest}}"
       }
     },
     {
@@ -21,7 +21,7 @@
         "Poltergeister.SeasonalCuteCharacters.ShaneFlowerDance"
       ],
       "Entries": {
-        "Condition": "SEASON spring, DAY_OF_MONTH 24"
+        "Condition": "{{FlowerDance}}"
       }
     },
     {
@@ -33,7 +33,7 @@
         "Poltergeister.SeasonalCuteCharacters.ShaneLuau"
       ],
       "Entries": {
-        "Condition": "SEASON summer, DAY_OF_MONTH 11"
+        "Condition": "{{Luau}}"
       }
     },
     {
@@ -45,7 +45,7 @@
         "Poltergeister.SeasonalCuteCharacters.ShaneJellies"
       ],
       "Entries": {
-        "Condition": "SEASON summer, DAY_OF_MONTH 28"
+        "Condition": "{{Jellies}}"
       }
     },
     {
@@ -57,7 +57,7 @@
         "Poltergeister.SeasonalCuteCharacters.ShaneFair"
       ],
       "Entries": {
-        "Condition": "SEASON fall, DAY_OF_MONTH 16"
+        "Condition": "{{Fair}}"
       }
     },
     {
@@ -69,10 +69,7 @@
         "Poltergeister.SeasonalCuteCharacters.ShaneSpirit"
       ],
       "Entries": {
-        "Condition": "SEASON fall, DAY_OF_MONTH 27"
-      },
-      "When": {
-        "DisableForSpiritsEve": false
+        "Condition": "{{SpiritsEve}}"
       }
     },
     {
@@ -84,7 +81,7 @@
         "Poltergeister.SeasonalCuteCharacters.ShaneIceFestival"
       ],
       "Entries": {
-        "Condition": "SEASON winter, DAY_OF_MONTH 8"
+        "Condition": "{{IceFestival}}"
       }
     },
     {
@@ -96,7 +93,7 @@
         "Poltergeister.SeasonalCuteCharacters.ShaneWinterStar"
       ],
       "Entries": {
-        "Condition": "SEASON winter, DAY_OF_MONTH 25"
+        "Condition": "{{WinterStar}}"
       }
     }
   ]

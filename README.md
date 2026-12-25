@@ -17,7 +17,7 @@ An add-on for Seasonal Cute Characters that lets NPCs wear their festival outfit
 
 You are free to do whatever you want with this mod, as long as you credit me as the original author.
 
-Thanks to Poltergeister and everyone who contributed in any way to **Seasonal Cute Characters**. It is such a lovely mod that it feels impossible to play without it.
+Thanks to Poltergeister, AverageFazeFan and everyone who contributed in any way to **Seasonal Cute Characters**. It is such a lovely mod that it feels impossible to play without it.
 
 Thanks to ConcernedApe for creating **Stardew Valley** in the first place - truly one of the best games ever made.
 
@@ -33,7 +33,7 @@ You can also toggle Spirit's Eve separately, in case you don't want Pelican Town
 
 ## Installation
 
-1. Unzip the mod folder into *Stardew Valley/Mods*.
+1. Unzip the mod folder into _Stardew Valley/Mods_.
 2. Run the game using **SMAPI**.
 
 ### Settings
@@ -49,9 +49,35 @@ Currently, **Festival All Day Long** only affects vanilla NPCs. I might add supp
 If you want to make support for your custom NPCs, you can copy and edit the included template file by replacing "NPC" with your character's internal name. You'll also have to update config.json.
 
 Compatibility is not guaranteed with mods that alter:
+
 - **Festival dates**: Outfits are triggered based on the vanilla `SEASON` and `DAY_OF_MONTH` tokens.
 - **Aerobics days**: Workout outfits only trigger on non-festival Tuesdays (though you can disable this feature in the config).
 - **Weather**: Workout outfits only trigger during sunny, windy, or snowy weather, ignoring custom weather IDs (again, this can be disabled in the config).
+
+### Changelog
+
+#### Future updates
+
+- Fix Shane console warnings
+- Add support for Candidate Pajamas
+- Add support for SVE & East Scarp
+
+#### 1.1.0
+
+- Included Harvey & SVE Claire events that use aerobics outfits (thanks to AverageFazeFan)
+- Refactored code to follow the DRY principle
+
+#### 1.0.2
+
+- Added `UpdateKeys` to manifest so SMAPI can detect updates
+
+#### 1.0.1
+
+- Added template files for custom user additions
+
+#### 1.0.0
+
+- Initial release
 
 ### Source code
 

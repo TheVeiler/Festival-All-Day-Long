@@ -9,7 +9,7 @@
         "Poltergeister.SeasonalCuteCharacters.MarlonFlowerDance"
       ],
       "Entries": {
-        "Condition": "SEASON spring, DAY_OF_MONTH 24"
+        "Condition": "{{FlowerDance}}"
       }
     }
   ]
