@@ -12,12 +12,11 @@
       "Default": "true"
     },
     "EnableAerobics": {
-      "Description": "Caroline, Emily, Jodi, Marnie, and Robin will wear their workout outfits all day on aerobics days, not just during class.",
+      "Description": "Caroline, Emily, Jodi, Marnie, and Robin will wear their workout outfits all day on aerobics days, not just during class",
       "AllowValues": "true, false",
       "Default": "false"
     }
   },
-
   "DynamicTokens": [
     { "Name": "EggFest", "Value": false },
     {
@@ -368,135 +367,12 @@
         "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false
       }
     },
-    /**** EAST SCARP CHARACTERS */
+    /***** EXPANSION LOADERS */
     {
       "Action": "Include",
-      "FromFile": "assets/EastScarp/Aideen.json",
+      "FromFile": "assets/EastScarp/_loader.json",
       "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteAideen": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/EastScarp/Eloise.json",
-      "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteEloise": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/EastScarp/Eyvinder.json",
-      "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteEyvinder": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/EastScarp/Jacob.json",
-      "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJacob": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/EastScarp/Jasper.json",
-      "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJasper": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/EastScarp/Jessie.json",
-      "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJessie": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/EastScarp/Josephine.json",
-      "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJosephine": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/EastScarp/Juliet.json",
-      "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJuliet": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/EastScarp/Kataryna.json",
-      "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteKataryna": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/EastScarp/Oliver.json",
-      "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteOliver": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/EastScarp/Rosa.json",
-      "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteRosa": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/EastScarp/Victoria.json",
-      "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteVictoria": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/EastScarp/Vivienne.json",
-      "When": {
-        "HasMod |contains=Lemurkat.EastScarpNPCs": true,
-        "HasMod |contains=Poltergeister.SeasonalCuteSpritesES": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteVivienne": true
+        "HasMod": "Lemurkat.EastScarpNPCs, Poltergeister.SeasonalCuteSpritesES"
       }
     }
   ]

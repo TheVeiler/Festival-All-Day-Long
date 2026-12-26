@@ -1,7 +1,7 @@
 {
   "Name": "Festival All Day Long - Add-on for Seasonal Cute Characters",
   "Author": "theveiler",
-  "Version": "1.1.1",
+  "Version": "1.2.0",
   "Description": "An add-on for Seasonal Cute Characters that lets NPCs wear their festival outfits all day long (from 6:00 AM to 2:00 AM) whenever applicable.",
   "UniqueID": "theveiler.FestivalAllDayLong",
   "UpdateKeys": ["Nexus:57666"],
@@ -14,12 +14,16 @@
       "IsRequired": true
     },
     {
+      "UniqueID": "Spiderbuttons.CMCT",
+      "IsRequired": true
+    },
+    {
       "UniqueID": "Poltergeister.SeasonalCuteSpritesES",
       "IsRequired": false
     },
     {
-      "UniqueID": "Spiderbuttons.CMCT",
-      "IsRequired": true
+      "UniqueID": "Lemurkat.EastScarpNPCs",
+      "IsRequired": false
     }
   ]
 }

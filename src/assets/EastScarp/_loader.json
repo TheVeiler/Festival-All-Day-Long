@@ -1,0 +1,108 @@
+{
+  "Changes": [
+    {
+      "Action": "Include",
+      "FromFile": "Aideen.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteAideen": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Eloise.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteEloise": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Eyvinder.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteEyvinder": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Jacob.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJacob": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Jasper.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJasper": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Jessie.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJessie": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Josephine.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJosephine": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Juliet.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJuliet": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Kataryna.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteKataryna": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Oliver.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteOliver": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Rosa.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteRosa": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Victoria.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteVictoria": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Vivienne.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteVivienne": true
+      }
+    }
+  ]
+}

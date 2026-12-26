@@ -58,13 +58,12 @@ Compatibility is not guaranteed with mods that alter:
 
 #### Future updates
 
-- Fix Shane console warnings
 - Add support for Candidate Pajamas
 - Add support for SVE
-- Fix characters not showing correct outfit in profile menu
 
-#### 1.1.2
+#### 1.2.0
 
+- Fixed Shane console warnings (see [Shane.json](./src/assets/Vanilla/Shane.json) for more info)
 - Added support for East Scarp characters
 
 #### 1.1.1

@@ -29,6 +29,13 @@
         "Poltergeister.SeasonalCuteCharacters.ShaneWinterStar": {
           "Condition": "{{WinterStar}}"
         }
+      },
+      "When": {
+        // From what I can tell, because SCC relies on token `Season` to create Poltergeister.SeasonalCuteCharacters.ShaneJoja,
+        // somehow it delays the whole block of changes until loading a save.
+        // Since my mod was overwriting Shane's appearance on game start, it tried to edit keys that didn't exist yet.
+        // This condition delays my edits until a save is loaded, so that the timing is safe.
+        "Season": "spring, summer, fall, winter"
       }
     }
   ]
