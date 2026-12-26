@@ -58,8 +58,9 @@ Compatibility is not guaranteed with mods that alter:
 
 #### Future updates
 
-- Add support for Candidate Pajamas
-- Add support for SVE
+- Add support for [Candidate Pajamas](https://www.nexusmods.com/stardewvalley/mods/47786)
+- Add support for [SCC SVE](https://www.nexusmods.com/stardewvalley/mods/5969) (and [SCC SVE Vanilla](https://www.nexusmods.com/stardewvalley/mods/5975))
+- Add support for [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202)
 
 #### 1.2.0
 

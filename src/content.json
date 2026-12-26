@@ -68,14 +68,16 @@
       }
     },
 
-    { "Name": "SpiritsEve", "Value": false },
     {
       "Name": "SpiritsEve",
-      "Value": "ANY \"SEASON fall, DAY_OF_MONTH 27\" \"IS_EVENT festival_fall27\"",
+      "Value": "{{Spiderbuttons.CMCT/Dynamic: Poltergeister.SeasonalCuteCharacters, UseSpiritsEveOutfit}}"
+    },
+    {
+      "Name": "SpiritsEve",
+      "Value": "{{SpiritsEve}} \"SEASON fall, DAY_OF_MONTH 27\"",
       "When": {
         "EnableMod": true,
-        "DisableForSpiritsEve": false,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, FestivalOutfitsEnabled": true
+        "DisableForSpiritsEve": false
       }
     },
 
@@ -101,25 +103,14 @@
 
     {
       "Name": "AerobicsClass",
-      "Value": false
+      "Value": "{{Spiderbuttons.CMCT/Dynamic: Poltergeister.SeasonalCuteCharacters, UseAerobicsOutfit}}" // dedicated token
     },
     {
       "Name": "AerobicsClass",
-      "Value": "ANY \"DAY_OF_WEEK Tuesday, WEATHER Town Sun Wind Snow, !IS_FESTIVAL_DAY Any\" \"IS_EVENT 58\"",
+      "Value": "{{AerobicsClass}} \"DAY_OF_WEEK Tuesday, WEATHER Town Sun Wind Snow, !IS_FESTIVAL_DAY Any\"",
       "When": {
         "EnableMod": true,
-        "EnableAerobics": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, ExtraOutfitsEnabled": true
-      }
-    },
-    {
-      "Name": "AerobicsClass",
-      "Value": "{{AerobicsClass}} \"IS_EVENT 3219874, LOCATION_NAME Target SeedShop\"", // Claire's 8 heart event
-      "When": {
-        "EnableMod": true,
-        "EnableAerobics": true,
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, ExtraOutfitsEnabled": true,
-        "HasMod |contains=FlashShifter.StardewValleyExpandedCP": true
+        "EnableAerobics": true
       }
     }
   ],
