@@ -7,7 +7,7 @@
       "Default": "true"
     },
     "DisableForSpiritsEve": {
-      "Description": "NPCs will _not_ wear their Spirit's Eve costumes all day",
+      "Description": "NPCs will *not* wear their Spirit's Eve costumes all day",
       "AllowValues": "true, false",
       "Default": "true"
     },
@@ -70,7 +70,7 @@
 
     {
       "Name": "SpiritsEve",
-      "Value": "{{Spiderbuttons.CMCT/Dynamic: Poltergeister.SeasonalCuteCharacters, UseSpiritsEveOutfit}}"
+      "Value": "{{Spiderbuttons.CMCT/Dynamic: Poltergeister.SeasonalCuteCharacters, UseSpiritsEveOutfit}}" // dedicated token
     },
     {
       "Name": "SpiritsEve",
