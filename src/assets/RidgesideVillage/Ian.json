@@ -1,0 +1,47 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Ian", "Appearance"],
+      "Fields": {
+        "Rafseazz.RSVSeasonalOutfits.Ian.FlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Ian", "Appearance"],
+      "Fields": {
+        "Rafseazz.RSVSeasonalOutfits.Ian.SpiritsEve1": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 1}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Ian.SpiritsEve2": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 0}}"
+        }
+      },
+      "When": {
+        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Ian}}": "enabled",
+        "{{Spiderbuttons.CMCT/Dynamic: Rafseazz.RSVSeasonalOutfits, SeasonalIanToken}}": true
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Ian", "Appearance"],
+      "Fields": {
+        "Rafseazz.RSVSeasonalOutfits.Ian.SpiritsEve1": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 1}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Ian.SpiritsEve2": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 0}}"
+        }
+      },
+      "When": {
+        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Ian}}": "festivals always"
+      }
+    }
+  ]
+}

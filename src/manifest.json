@@ -1,8 +1,8 @@
 {
   "Name": "Festival All Day Long - Add-on for Seasonal Cute Characters",
   "Author": "theveiler",
-  "Version": "1.2.0",
-  "Description": "An add-on for Seasonal Cute Characters that lets NPCs wear their festival outfits all day long (from 6:00 AM to 2:00 AM) whenever applicable.",
+  "Version": "1.3.0",
+  "Description": "NPCs wear their festival outfits from 6:00 AM to 2:00 AM. [Add-on for Seasonal Cute Characters]",
   "UniqueID": "theveiler.FestivalAllDayLong",
   "UpdateKeys": ["Nexus:57666"],
   "ContentPackFor": {
@@ -23,6 +23,14 @@
     },
     {
       "UniqueID": "Lemurkat.EastScarpNPCs",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "Rafseazz.RSVSeasonalOutfits",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "Rafseazz.RidgesideVillage",
       "IsRequired": false
     }
   ]

@@ -1,6 +1,6 @@
 # Festival All Day Long - Add-on for Seasonal Cute Characters
 
-An add-on for Seasonal Cute Characters that lets NPCs wear their festival outfits all day long (from 6:00 AM to 2:00 AM) whenever applicable.
+NPCs wear their festival outfits from 6:00 AM to 2:00 AM. [Add-on for Seasonal Cute Characters]
 
 ## Requirements
 
@@ -28,8 +28,6 @@ And thanks to everyone reading this; having people check out my mods means a lot
 Ever noticed how NPCs wear their normal seasonal outfits before and after a festival? With this add-on for **Seasonal Cute Characters**, they will wear their festival outfits all day, from 6:00 AM to 2:00 AM! Now they actually realize it's the Egg Festival, Flower Dance, Luau, Dance of the Moonlight Jellies, Stardew Valley Fair, Spirit's Eve, Festival of Ice, or Feast of the Winter Star, and get dressed accordingly as soon as they wake up!
 
 You can also toggle Spirit's Eve separately, in case you don't want Pelican Town turning into a Michael Jackson music video. There is also an option for the aerobics group, if you prefer Jodi doing her household chores all sweaty (no kink-shaming here).
-
-**Note :** For some reason, Shane may trigger warnings in the SMAPI console. You can safely ignore these warnings as long as he is wearing the right outfit, but if you notice any in-game weirdness, please let me know!
 
 ## Installation
 
@@ -60,12 +58,15 @@ Compatibility is not guaranteed with mods that alter:
 
 - Add support for [Candidate Pajamas](https://www.nexusmods.com/stardewvalley/mods/47786)
 - Add support for [SCC SVE](https://www.nexusmods.com/stardewvalley/mods/5969) (and [SCC SVE Vanilla](https://www.nexusmods.com/stardewvalley/mods/5975))
-- Add support for [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202)
+
+#### 1.3.0
+
+- Added support for [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202)
 
 #### 1.2.0
 
 - Fixed Shane console warnings (see [Shane.json](./src/assets/Vanilla/Shane.json) for more info)
-- Added support for East Scarp characters
+- Added support for [East Scarp characters](https://www.nexusmods.com/stardewvalley/mods/16045)
 
 #### 1.1.1
 

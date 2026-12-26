@@ -1,0 +1,20 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Faye", "Appearance"],
+      "Fields": {
+        "Rafseazz.RSVSeasonalOutfits.Faye.FlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Faye.SpiritsEve1": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 1}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Faye.SpiritsEve2": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 0}}"
+        }
+      }
+    }
+  ]
+}

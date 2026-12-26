@@ -1,0 +1,20 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Shanice", "Appearance"],
+      "Fields": {
+        "Rafseazz.RSVSeasonalOutfits.Shanice.FlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Shanice.SpiritsEve1": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 1}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Shanice.SpiritsEve2": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 0}}"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Trinnie", "Appearance"],
+      "Fields": {
+        "Rafseazz.RSVSeasonalOutfits.Trinnie.FlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Trinnie.SpiritsEve1": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 1}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Trinnie.SpiritsEve2": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 0}}"
+        }
+      }
+    }
+  ]
+}

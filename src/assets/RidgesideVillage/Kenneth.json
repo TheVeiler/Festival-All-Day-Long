@@ -1,0 +1,20 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Kenneth", "Appearance"],
+      "Fields": {
+        "Rafseazz.RSVSeasonalOutfits.Kenneth.FlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Kenneth.SpiritsEve1": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 1}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Kenneth.SpiritsEve2": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 0}}"
+        }
+      }
+    }
+  ]
+}

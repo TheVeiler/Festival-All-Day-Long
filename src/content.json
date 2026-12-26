@@ -365,6 +365,13 @@
       "When": {
         "HasMod": "Lemurkat.EastScarpNPCs, Poltergeister.SeasonalCuteSpritesES"
       }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/RidgesideVillage/_loader.json",
+      "When": {
+        "HasMod": "Rafseazz.RidgesideVillage, Rafseazz.RSVSeasonalOutfits"
+      }
     }
   ]
 }

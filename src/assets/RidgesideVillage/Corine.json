@@ -1,0 +1,50 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Corine", "Appearance"],
+      "Fields": {
+        "Rafseazz.RSVSeasonalOutfits.Corine.EggFestival": {
+          "Condition": "{{EggFest}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Corine.FlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Corine", "Appearance"],
+      "Fields": {
+        "Rafseazz.RSVSeasonalOutfits.Corine.SpiritsEve1": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 1}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Corine.SpiritsEve2": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 0}}"
+        }
+      },
+      "When": {
+        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Corine}}": "enabled",
+        "{{Spiderbuttons.CMCT/Dynamic: Rafseazz.RSVSeasonalOutfits, SeasonalCorineToken}}": true
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Corine", "Appearance"],
+      "Fields": {
+        "Rafseazz.RSVSeasonalOutfits.Corine.SpiritsEve1": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 1}}"
+        },
+        "Rafseazz.RSVSeasonalOutfits.Corine.SpiritsEve2": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 0}}"
+        }
+      },
+      "When": {
+        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Corine}}": "festivals always"
+      }
+    }
+  ]
+}
