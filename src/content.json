@@ -361,16 +361,16 @@
     /***** EXPANSION LOADERS */
     {
       "Action": "Include",
-      "FromFile": "assets/EastScarp/_loader.json",
+      "FromFile": "assets/EastScarp/Poltergeister.SeasonalCuteSpritesES/_loader.json",
       "When": {
-        "HasMod": "Lemurkat.EastScarpNPCs, Poltergeister.SeasonalCuteSpritesES"
+        "HasMod": "Poltergeister.SeasonalCuteSpritesES"
       }
     },
     {
       "Action": "Include",
-      "FromFile": "assets/RidgesideVillage/_loader.json",
+      "FromFile": "assets/RidgesideVillage/Rafseazz.RSVSeasonalOutfits/_loader.json",
       "When": {
-        "HasMod": "Rafseazz.RidgesideVillage, Rafseazz.RSVSeasonalOutfits"
+        "HasMod": "Rafseazz.RSVSeasonalOutfits"
       }
     }
   ]

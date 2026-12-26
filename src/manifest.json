@@ -22,15 +22,7 @@
       "IsRequired": false
     },
     {
-      "UniqueID": "Lemurkat.EastScarpNPCs",
-      "IsRequired": false
-    },
-    {
       "UniqueID": "Rafseazz.RSVSeasonalOutfits",
-      "IsRequired": false
-    },
-    {
-      "UniqueID": "Rafseazz.RidgesideVillage",
       "IsRequired": false
     }
   ]

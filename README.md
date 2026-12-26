@@ -42,7 +42,9 @@ You can also toggle Spirit's Eve separately, in case you don't want Pelican Town
 
 ### Compatibility
 
-Currently, **Festival All Day Long** only affects vanilla NPCs. I might add support for major mods like **Stardew Valley Expanded** or **East Scarp** in a future update if this is asked for.
+Currently, **Festival All Day Long** works with vanilla NPCs.
+
+It *should* work with **East Scarp** and **Ridgeside Village** but since I don't play these mods, I can't confirm it for certain. I'll add support for **Stardew Valley Expanded** in a future update, too.
 
 If you want to make support for your custom NPCs, you can copy and edit the included template file by replacing "NPC" with your character's internal name. You'll also have to update config.json.
 
@@ -57,7 +59,8 @@ Compatibility is not guaranteed with mods that alter:
 #### Future updates
 
 - Add support for [Candidate Pajamas](https://www.nexusmods.com/stardewvalley/mods/47786)
-- Add support for [SCC SVE](https://www.nexusmods.com/stardewvalley/mods/5969) (and [SCC SVE Vanilla](https://www.nexusmods.com/stardewvalley/mods/5975))
+- Add support for [SCC SVE](https://www.nexusmods.com/stardewvalley/mods/5969)
+- Add support for [SCC SVE Vanilla](https://www.nexusmods.com/stardewvalley/mods/5975)
 
 #### 1.3.0
 
