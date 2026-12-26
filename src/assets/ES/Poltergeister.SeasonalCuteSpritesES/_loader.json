@@ -2,7 +2,7 @@
   "Changes": [
     {
       "Action": "Include",
-      "FromFile": "Aideen.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Aideen.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteAideen": true
@@ -10,7 +10,7 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Eloise.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Eloise.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteEloise": true
@@ -18,7 +18,7 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Eyvinder.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Eyvinder.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteEyvinder": true
@@ -26,7 +26,7 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Jacob.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Jacob.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJacob": true
@@ -34,7 +34,7 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Jasper.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Jasper.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJasper": true
@@ -42,7 +42,7 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Jessie.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Jessie.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJessie": true
@@ -50,7 +50,7 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Josephine.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Josephine.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJosephine": true
@@ -58,7 +58,7 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Juliet.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Juliet.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteJuliet": true
@@ -66,7 +66,7 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Kataryna.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Kataryna.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteKataryna": true
@@ -74,7 +74,7 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Oliver.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Oliver.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteOliver": true
@@ -82,7 +82,7 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Rosa.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Rosa.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteRosa": true
@@ -90,7 +90,7 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Victoria.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Victoria.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteVictoria": true
@@ -98,7 +98,7 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Vivienne.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/Vivienne.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, FestivalOutfits": true,
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesES, CuteVivienne": true

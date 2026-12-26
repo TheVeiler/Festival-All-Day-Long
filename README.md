@@ -67,6 +67,7 @@ Compatibility is not guaranteed with mods that alter:
 
 - Add support for [SCC SVE](https://www.nexusmods.com/stardewvalley/mods/5969)
 - Added support for [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202)
+- Fixed broken file paths for East Scarp characters
 
 #### 1.2.0
 

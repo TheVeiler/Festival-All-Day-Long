@@ -2,77 +2,77 @@
   "Changes": [
     {
       "Action": "Include",
-      "FromFile": "Alesia.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Alesia.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterAlesia": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "Andy.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Andy.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterAndy": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "Claire.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Claire.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterClaire": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "GuntherSilvian.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/GuntherSilvian.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterGunther": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "Isaac.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Isaac.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterIsaac": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "Lance.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Lance.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterLance": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "Magnus.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Magnus.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterMagnus": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "MarlonFay.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/MarlonFay.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterMarlon": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "Martin.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Martin.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterMartin": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "Olivia.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Olivia.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterOlivia": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "Sandy.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Sandy.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterSandy": true,
         // since it is mandatory dependency, this should never load
@@ -81,28 +81,28 @@
     },
     {
       "Action": "Include",
-      "FromFile": "Scarlett.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Scarlett.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterScarlett": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "Sophia.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Sophia.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterSophia": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "Susan.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Susan.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterSusan": true
       }
     },
     {
       "Action": "Include",
-      "FromFile": "Victor.json",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/Victor.json",
       "When": {
         "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterVictor": true
       }

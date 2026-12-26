@@ -121,7 +121,7 @@
       "Action": "Include",
       "FromFile": "assets/Vanilla/_loader.json"
     },
-    
+
     /***** EXPANSION LOADERS */
     {
       "Action": "Include",
@@ -139,14 +139,14 @@
     },
     {
       "Action": "Include",
-      "FromFile": "assets/EastScarp/Poltergeister.SeasonalCuteSpritesES/_loader.json",
+      "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/_loader.json",
       "When": {
         "HasMod": "Poltergeister.SeasonalCuteSpritesES"
       }
     },
     {
       "Action": "Include",
-      "FromFile": "assets/RidgesideVillage/Rafseazz.RSVSeasonalOutfits/_loader.json",
+      "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/_loader.json",
       "When": {
         "HasMod": "Rafseazz.RSVSeasonalOutfits"
       }
