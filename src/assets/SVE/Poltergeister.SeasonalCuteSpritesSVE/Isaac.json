@@ -1,0 +1,17 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Isaac", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteSpritesSVE.IsaacFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        }
+      },
+      "When": {
+        "{{Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, FestivalOutfits}}": true
+      }
+    }
+  ]
+}

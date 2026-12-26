@@ -1,0 +1,17 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["MarlonFay", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteSpritesSVE.MarlonFayFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        }
+      },
+      "When": {
+        "{{Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, FestivalOutfits}}": true
+      }
+    }
+  ]
+}

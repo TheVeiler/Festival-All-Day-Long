@@ -1,0 +1,20 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Victor", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteSpritesSVE.VictorFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteSpritesSVE.VictorSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
+      },
+      "When": {
+        "{{Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, FestivalOutfits}}": true
+      }
+    }
+  ]
+}

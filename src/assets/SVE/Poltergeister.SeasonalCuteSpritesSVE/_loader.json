@@ -1,0 +1,111 @@
+{
+  "Changes": [
+    {
+      "Action": "Include",
+      "FromFile": "Alesia.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterAlesia": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Andy.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterAndy": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Claire.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterClaire": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "GuntherSilvian.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterGunther": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Isaac.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterIsaac": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Lance.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterLance": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Magnus.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterMagnus": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "MarlonFay.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterMarlon": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Martin.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterMartin": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Olivia.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterOlivia": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Sandy.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterSandy": true,
+        // since it is mandatory dependency, this should never load
+        "HasMod |contains=Poltergeister.SeasonalCuteCharacters": false
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Scarlett.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterScarlett": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Sophia.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterSophia": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Susan.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterSusan": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Victor.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, SlightlyCuterVictor": true
+      }
+    }
+  ]
+}

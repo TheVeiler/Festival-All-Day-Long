@@ -1,0 +1,33 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Olivia", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteSpritesSVE.OliviaFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteSpritesSVE.OliviaSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
+      },
+      "When": {
+        "{{Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, FestivalOutfits}}": true
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Olivia", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteSpritesSVE.OliviaAerobics": {
+          "Condition": "{{AerobicsClass}}"
+        }
+      },
+      "When": {
+        "{{Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, ExtraOutfits}}": true
+      }
+    }
+  ]
+}

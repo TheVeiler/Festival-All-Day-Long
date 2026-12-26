@@ -116,249 +116,27 @@
   ],
 
   "Changes": [
-    /**** VANILLA CHARACTERS */
+    /**** VANILLA LOADER */
     {
       "Action": "Include",
-      "FromFile": "assets/Vanilla/Abigail.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterAbigail": true
-      }
+      "FromFile": "assets/Vanilla/_loader.json"
     },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Alex.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterAlex": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Caroline.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterCaroline": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Clint.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterClint": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Demetrius.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterDemetrius": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Elliott.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterElliott": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Emily.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterEmily": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Evelyn.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterEvelyn": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/George.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterGeorge": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Gunther.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterGunther": true,
-        "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Gus.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterGus": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Haley.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterHaley": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Harvey.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterHarvey": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Jas.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterJas": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Jodi.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterJodi": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Kent.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterKent": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Leah.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterLeah": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Leo.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterLeo": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Lewis.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterLewis": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Linus.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterLinus": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Marlon.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterMarlon": true,
-        "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Marnie.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterMarnie": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Maru.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterMaru": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Pam.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterPam": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Penny.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterPenny": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Pierre.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterPierre": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Robin.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterRobin": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Sam.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterSam": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Sandy.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterSandy": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Sebastian.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterSebastian": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Shane.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterShane": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Vincent.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterVincent": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Willy.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterWilly": true
-      }
-    },
-    {
-      "Action": "Include",
-      "FromFile": "assets/Vanilla/Wizard.json",
-      "When": {
-        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteCharacters, SlightlyCuterWizard": true,
-        "HasMod |contains=FlashShifter.StardewValleyExpandedCP": false
-      }
-    },
+    
     /***** EXPANSION LOADERS */
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalCuteSpritesSVE/_loader.json",
+      "When": {
+        "HasMod": "Poltergeister.SeasonalCuteSpritesSVE"
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/_loader.json",
+      "When": {
+        "HasMod": "Poltergeister.SeasonalOutfitsSVE"
+      }
+    },
     {
       "Action": "Include",
       "FromFile": "assets/EastScarp/Poltergeister.SeasonalCuteSpritesES/_loader.json",
