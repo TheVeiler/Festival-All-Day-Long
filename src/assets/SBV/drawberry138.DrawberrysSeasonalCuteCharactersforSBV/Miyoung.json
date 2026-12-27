@@ -1,0 +1,14 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["MiyoungSBV", "Appearance"],
+      "Fields": {
+        "drawberry138.DrawberrysSeasonalCuteCharactersforSBV.DBMiyoungFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        }
+      }
+    }
+  ]
+}

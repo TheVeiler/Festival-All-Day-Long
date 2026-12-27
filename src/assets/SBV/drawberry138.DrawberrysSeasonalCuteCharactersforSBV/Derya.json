@@ -1,0 +1,14 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["DeryaSBV", "Appearance"],
+      "Fields": {
+        "drawberry138.DrawberrysSeasonalCuteCharactersforSBV.DBDeryaFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        }
+      }
+    }
+  ]
+}

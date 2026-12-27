@@ -1,0 +1,14 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["EzraSBV", "Appearance"],
+      "Fields": {
+        "drawberry138.DrawberrysSeasonalCuteCharactersforSBV.DBEzraFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        }
+      }
+    }
+  ]
+}

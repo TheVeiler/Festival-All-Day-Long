@@ -1,0 +1,14 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["MaiaSBV", "Appearance"],
+      "Fields": {
+        "drawberry138.DrawberrysSeasonalCuteCharactersforSBV.DBMaiaFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        }
+      }
+    }
+  ]
+}

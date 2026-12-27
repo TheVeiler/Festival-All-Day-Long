@@ -1,0 +1,102 @@
+{
+  "Changes": [
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/Alesia.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterAlesia": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/Andy.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterAndy": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/Claire.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterClaire": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/GuntherSilvian.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterGunther": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/Isaac.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterIsaac": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/Lance.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterLance": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/Magnus.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterMagnus": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/MarlonFay.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterMarlon": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/Martin.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterMartin": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/Olivia.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterOlivia": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/Scarlett.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterScarlett": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/Sophia.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterSophia": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/Susan.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterSusan": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SVE/Poltergeister.SeasonalOutfitsSVE/Victor.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalOutfitsSVE, SlightlyCuterVictor": true
+      }
+    }
+  ]
+}

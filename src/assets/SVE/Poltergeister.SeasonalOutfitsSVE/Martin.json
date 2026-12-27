@@ -1,0 +1,17 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Martin", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteSpritesSVE.MartinFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteSpritesSVE.MartinSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        }
+      }
+    }
+  ]
+}

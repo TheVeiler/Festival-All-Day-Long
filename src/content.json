@@ -150,6 +150,13 @@
       "When": {
         "HasMod": "Rafseazz.RSVSeasonalOutfits"
       }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/_loader.json",
+      "When": {
+        "HasMod": "drawberry138.DrawberrysSeasonalCuteCharactersforSBV"
+      }
     }
   ]
 }

@@ -1,0 +1,116 @@
+{
+  "Changes": [
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Aicha.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteAicha": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Amina.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteAmina": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Ari.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteAri": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Blake.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteBlake": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Derya.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteDerya": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Diala.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteDiala": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Elias.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteElias": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Ezra.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteEzra": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Iman.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteIman": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Jumana.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteJumana": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Lyenne.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteLyenne": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Maia.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteMaia": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Miyoung.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteMiyoung": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Ophelia.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteOphelia": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Reihana.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteReihana": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/SBV/drawberry138.DrawberrysSeasonalCuteCharactersforSBV/Silas.json",
+      "When": {
+        "Spiderbuttons.CMCT/Config: drawberry138.DrawberrysSeasonalCuteCharactersforSBV, CuteSilas": true
+      }
+    }
+  ]
+}

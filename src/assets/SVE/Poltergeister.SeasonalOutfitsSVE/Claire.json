@@ -1,0 +1,21 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["Claire", "Appearance"],
+      "Fields": {
+        "Poltergeister.SeasonalCuteSpritesSVE.ClaireFlowerDance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Poltergeister.SeasonalCuteSpritesSVE.ClaireSpirit": {
+          "Condition": "{{SpiritsEve}}"
+        },
+
+        "Poltergeister.SeasonalCuteSpritesSVE.ClaireAerobics": {
+          "Condition": "{{AerobicsClass}}"
+        }
+      }
+    }
+  ]
+}

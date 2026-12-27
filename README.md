@@ -12,6 +12,11 @@ NPCs wear their festival outfits from 6:00 AM to 2:00 AM. [Add-on for Seasonal C
 ### Optional
 
 - [Generic Mod Config Menu (GMCM)](https://www.nexusmods.com/stardewvalley/mods/5098) - tested with v1.16.0
+- [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969) - not tested yet
+- [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975) - not tested yet
+- [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045) - not tested yet
+- [Seasonal Outfits for Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202) - not tested yet
+- [Drawberry's Seasonal Cute Characters for SBV](https://www.nexusmods.com/stardewvalley/mods/55702) - not tested yet
 
 ## Permissions and credits
 
@@ -44,7 +49,7 @@ You can also toggle Spirit's Eve separately, in case you don't want Pelican Town
 
 Currently, **Festival All Day Long** works with vanilla NPCs.
 
-It *should* work with **East Scarp** and **Ridgeside Village** but since I don't play these mods, I can't confirm it for certain. I'll add support for **Stardew Valley Expanded** in a future update, too.
+It _should_ work with **East Scarp** and **Ridgeside Village** but since I don't play these mods, I can't say for sure. I'll add support for **Stardew Valley Expanded** in a future update, too.
 
 If you want to make support for your custom NPCs, you can copy and edit the included template file by replacing "NPC" with your character's internal name. You'll also have to update config.json.
 
@@ -54,25 +59,33 @@ Compatibility is not guaranteed with mods that alter:
 - **Aerobics days**: Workout outfits only trigger on non-festival Tuesdays (though you can disable this feature in the config).
 - **Weather**: Workout outfits only trigger during sunny, windy, or snowy weather, ignoring custom weather IDs (again, this can be disabled in the config).
 
+### Useful links
+
+- [Source code on GitHub](https://github.com/TheVeiler/Festival-All-Day-Long)
+- [Nexus Page](https://www.nexusmods.com/stardewvalley/mods/57666)
+
 ### Changelog
 
 #### Future updates
 
-- Add support for [Candidate Pajamas](https://www.nexusmods.com/stardewvalley/mods/47786)
-- Add support for [SCC SVE Vanilla](https://www.nexusmods.com/stardewvalley/mods/5975)
-- Add support for [Sunberry Village](https://www.nexusmods.com/stardewvalley/mods/55702)
-- Add support for [Bear Farm](https://www.nexusmods.com/stardewvalley/mods/45999)
+- Add support for [Marriageable Candidate Pajamas](https://www.nexusmods.com/stardewvalley/mods/47786)
+- Add support for [Drawberry's Seasonal Cute Characters for the Bear Fam](https://www.nexusmods.com/stardewvalley/mods/45999)
+
+#### 1.4.0
+
+- Added support for [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)
+- Added support for [Drawberry's Seasonal Cute Characters for SBV](https://www.nexusmods.com/stardewvalley/mods/55702)
 
 #### 1.3.0
 
-- Add support for [SCC SVE](https://www.nexusmods.com/stardewvalley/mods/5969)
-- Added support for [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202)
+- Added support for [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)
+- Added support for [Seasonal Outfits for Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202)
 - Fixed broken file paths for East Scarp characters
 
 #### 1.2.0
 
 - Fixed Shane console warnings (see [Shane.json](./src/assets/Vanilla/Shane.json) for more info)
-- Added support for [East Scarp characters](https://www.nexusmods.com/stardewvalley/mods/16045)
+- Added support for [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)
 
 #### 1.1.1
 
@@ -94,7 +107,3 @@ Compatibility is not guaranteed with mods that alter:
 #### 1.0.0
 
 - Initial release
-
-### Source code
-
-[Check on GitHub](https://github.com/TheVeiler/Festival-All-Day-Long)
