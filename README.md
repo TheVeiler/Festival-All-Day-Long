@@ -42,16 +42,21 @@ You can also toggle Spirit's Eve separately, in case you don't want Pelican Town
 ### Settings
 
 - **EnableMod**: If set to `false`, the mod is disabled and Seasonal Cute Characters will work normally.
-- **DisableForSpiritsEve**: If set to `true`, NPCs will _not_ wear their Spirit's Eve costumes all day (useful if you want to keep things somewhat normal before the festival).
+- **DisableForSpiritsEve**: If set to `true`, NPCs will _not_ wear their Spirit's Eve costumes all day. They will still change their outfits when the festival starts though.
 - **EnableAerobics**: If set to `true`, Caroline, Emily, Jodi, Marnie, and Robin will wear their workout outfits all day on aerobics days, not just during class.
 
 ### Compatibility
 
-Currently, **Festival All Day Long** works with vanilla NPCs.
+By design, **Festival All Day Long** works with **Seasonal Cute Characters**.
 
-It _should_ work with **East Scarp** and **Ridgeside Village** but since I don't play these mods, I can't say for sure. I'll add support for **Stardew Valley Expanded** in a future update, too.
+It _should_ also work with the following mods, but since I don't play them, I can't say for sure. Please leave a post if you find any bugs with them:
+- [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)
+- [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)
+- [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)
+- [Seasonal Outfits for Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202)
+- [Drawberry's Seasonal Cute Characters for SBV](https://www.nexusmods.com/stardewvalley/mods/55702)
 
-If you want to make support for your custom NPCs, you can copy and edit the included template file by replacing "NPC" with your character's internal name. You'll also have to update config.json.
+If you want to make it work for your own custom NPCs, you can copy and edit the included template file by replacing "NPC" with your character's internal name. You'll also have to update content.json.
 
 Compatibility is not guaranteed with mods that alter:
 
