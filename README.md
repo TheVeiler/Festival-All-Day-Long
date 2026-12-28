@@ -12,11 +12,11 @@ NPCs wear their festival outfits from 6:00 AM to 2:00 AM. [Add-on for Seasonal C
 ### Optional
 
 - [Generic Mod Config Menu (GMCM)](https://www.nexusmods.com/stardewvalley/mods/5098) - tested with v1.16.0
-- [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969) - not tested yet
-- [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975) - not tested yet
+- [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969) - tested with v3.0.0
+- [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975) - tested with v2.0.0
 - [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045) - not tested yet
 - [Bear Family Custom NPCs - An Add-On for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16197) - not tested yet
-- [Seasonal Outfits for Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202) - not tested yet
+- [Seasonal Outfits for Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202) - tested with v1.1.3
 - [Drawberry's Seasonal Cute Characters for SBV](https://www.nexusmods.com/stardewvalley/mods/55702) - not tested yet
 
 ## Permissions and credits
@@ -76,6 +76,12 @@ Compatibility is not guaranteed with mods that alter:
 #### Future updates
 
 - Add support for [Marriageable Candidate Pajamas](https://www.nexusmods.com/stardewvalley/mods/47786)
+
+#### 1.4.1
+
+- Compatibily hotfix with **Slightly Cuter Aesthetic for SVE**
+- Compatibily hotfix with **Seasonal Outfits for SVE (Vanilla Style)** (there's a bug with Gunther's portrait left, more investigation needed)
+- Compatibily hotfix with **Seasonal Outfits for Ridgeside Village**
 
 #### 1.4.0
 

@@ -7,42 +7,42 @@
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Alissa.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Alissa|contains= enabled, festivals always}}": true
+        "Spiderbuttons.CMCT/Dynamic: Rafseazz.RSVSeasonalOutfits, SeasonalAlissaToken": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Corine.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Corine|contains= enabled, festivals always}}": true
+        "Spiderbuttons.CMCT/Dynamic: Rafseazz.RSVSeasonalOutfits, SeasonalCorineToken": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Ian.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Ian|contains= enabled, festivals always}}": true
+        "Spiderbuttons.CMCT/Dynamic: Rafseazz.RSVSeasonalOutfits, SeasonalIanToken": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Kiarra.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Kiarra|contains= enabled, festivals always}}": true
+        "Spiderbuttons.CMCT/Dynamic: Rafseazz.RSVSeasonalOutfits, SeasonalKiarraToken": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Sean.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Sean|contains= enabled, festivals always}}": true
+        "Spiderbuttons.CMCT/Dynamic: Rafseazz.RSVSeasonalOutfits, SeasonalSeanToken": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Ysabelle.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Ysabelle|contains= enabled, festivals always}}": true
+        "Spiderbuttons.CMCT/Dynamic: Rafseazz.RSVSeasonalOutfits, SeasonalYsabelleToken": true
       }
     },
 
@@ -51,287 +51,287 @@
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Aguar.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Aguar|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Aguar|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Anton.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Anton|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Anton|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Ariah.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Ariah|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Ariah|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Bert.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Bert|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Bert|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Blair.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Blair|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Blair|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Bryle.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Bryle|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Bryle|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Carmen.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Carmen|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Carmen|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Daia.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Daia|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Daia|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Ezekiel.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Ezekiel|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Ezekiel|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Faye.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Faye|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Faye|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Flor.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Flor|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Flor|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Freddie.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Freddie|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Freddie|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Irene.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Irene|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Irene|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Jeric.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Jeric|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Jeric|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Jio.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Jio|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Jio|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/June.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, June|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, June|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Keahi.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Keahi|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Keahi|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Kenneth.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Kenneth|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Kenneth|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Kimpoi.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Kimpoi|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Kimpoi|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Kiwi.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Kiwi|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Kiwi|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Lenny.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Lenny|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Lenny|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Lola.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Lola|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Lola|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Lorenzo.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Lorenzo|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Lorenzo|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Louie.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Louie|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Louie|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Maddie.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Maddie|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Maddie|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Maive.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Maive|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Maive|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Malaya.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Malaya|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Malaya|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Naomi.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Naomi|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Naomi|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Olga.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Olga|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Olga|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Paula.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Paula|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Paula|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Philip.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Philip|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Philip|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Pika.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Pika|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Pika|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Richard.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Richard|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Richard|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Sean.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Sean|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Sean|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Shanice.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Shanice|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Shanice|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Shiro.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Shiro|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Shiro|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Sonny.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Sonny|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Sonny|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Torts.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Torts|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Torts|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Trinnie.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Trinnie|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Trinnie|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Yuuma.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Yuuma|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Yuuma|contains= enabled, festivals only": true
       }
     },
     {
       "Action": "Include",
       "FromFile": "assets/RSV/Rafseazz.RSVSeasonalOutfits/Zayne.json",
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Zayne|contains= enabled, festivals only}}": true
+        "Spiderbuttons.CMCT/Config: Rafseazz.RSVSeasonalOutfits, Zayne|contains= enabled, festivals only": true
       }
     }
   ]

@@ -1,7 +1,7 @@
 {
   "Name": "Festival All Day Long - Add-on for Seasonal Cute Characters",
   "Author": "theveiler",
-  "Version": "1.4.0",
+  "Version": "1.4.1",
   "Description": "NPCs wear their festival outfits from 6:00 AM to 2:00 AM. [Add-on for Seasonal Cute Characters]",
   "UniqueID": "theveiler.FestivalAllDayLong",
   "UpdateKeys": ["Nexus:57666"],

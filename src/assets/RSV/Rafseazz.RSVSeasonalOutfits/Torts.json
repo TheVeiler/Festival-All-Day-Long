@@ -5,9 +5,6 @@
       "Target": "Data/Characters",
       "TargetField": ["Torts", "Appearance"],
       "Fields": {
-        "Rafseazz.RSVSeasonalOutfits.Torts.FlowerDance": {
-          "Condition": "{{FlowerDance}}"
-        },
         "Rafseazz.RSVSeasonalOutfits.Torts.SpiritsEve1": {
           "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 1}}"
         },

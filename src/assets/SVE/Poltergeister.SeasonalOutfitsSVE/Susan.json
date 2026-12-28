@@ -5,13 +5,13 @@
       "Target": "Data/Characters",
       "TargetField": ["Susan", "Appearance"],
       "Fields": {
-        "Poltergeister.SeasonalCuteSpritesSVE.SusanFlowerDance": {
+        "Poltergeister.SeasonalOutfitsSVE.SusanFlowerDance": {
           "Condition": "{{FlowerDance}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.SusanLuau": {
+        "Poltergeister.SeasonalOutfitsSVE.SusanLuau": {
           "Condition": "{{Luau}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.SusanSpirit": {
+        "Poltergeister.SeasonalOutfitsSVE.SusanSpirit": {
           "Condition": "{{SpiritsEve}}"
         }
       }

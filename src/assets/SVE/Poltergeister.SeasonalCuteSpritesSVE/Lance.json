@@ -10,7 +10,7 @@
         }
       },
       "When": {
-        "{{Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, FestivalOutfits}}": true
+        "Spiderbuttons.CMCT/Config: Poltergeister.SeasonalCuteSpritesSVE, FestivalOutfits": true
       }
     }
   ]

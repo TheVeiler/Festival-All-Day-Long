@@ -5,10 +5,10 @@
       "Target": "Data/Characters",
       "TargetField": ["Martin", "Appearance"],
       "Fields": {
-        "Poltergeister.SeasonalCuteSpritesSVE.MartinFlowerDance": {
+        "Poltergeister.SeasonalOutfitsSVE.MartinFlowerDance": {
           "Condition": "{{FlowerDance}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.MartinSpirit": {
+        "Poltergeister.SeasonalOutfitsSVE.MartinSpirit": {
           "Condition": "{{SpiritsEve}}"
         }
       }

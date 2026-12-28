@@ -5,13 +5,13 @@
       "Target": "Data/Characters",
       "TargetField": ["Victor", "Appearance"],
       "Fields": {
-        "Poltergeister.SeasonalCuteSpritesSVE.VictorFlowerDance": {
+        "Poltergeister.SeasonalOutfitsSVE.VictorFlowerDance": {
           "Condition": "{{FlowerDance}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.VictorLuau": {
+        "Poltergeister.SeasonalOutfitsSVE.VictorLuau": {
           "Condition": "{{Luau}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.VictorSpirit": {
+        "Poltergeister.SeasonalOutfitsSVE.VictorSpirit": {
           "Condition": "{{SpiritsEve}}"
         }
       }

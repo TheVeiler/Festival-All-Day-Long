@@ -5,19 +5,19 @@
       "Target": "Data/Characters",
       "TargetField": ["Sophia", "Appearance"],
       "Fields": {
-        "Poltergeister.SeasonalCuteSpritesSVE.SophiaEggFestival": {
+        "Poltergeister.SeasonalOutfitsSVE.SophiaEggFestival": {
           "Condition": "{{EggFest}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.SophiaFlowerDance": {
+        "Poltergeister.SeasonalOutfitsSVE.SophiaFlowerDance": {
           "Condition": "{{FlowerDance}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.SophiaLuau": {
+        "Poltergeister.SeasonalOutfitsSVE.SophiaLuau": {
           "Condition": "{{Luau}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.SophiaJellies": {
+        "Poltergeister.SeasonalOutfitsSVE.SophiaJellies": {
           "Condition": "{{Jellies}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.SophiaSpirit": {
+        "Poltergeister.SeasonalOutfitsSVE.SophiaSpirit": {
           "Condition": "{{SpiritsEve}}"
         }
       }

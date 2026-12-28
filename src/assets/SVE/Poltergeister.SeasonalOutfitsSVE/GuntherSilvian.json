@@ -5,7 +5,7 @@
       "Target": "Data/Characters",
       "TargetField": ["Gunther", "Appearance"],
       "Fields": {
-        "Poltergeister.SeasonalCuteSpritesSVE.GuntherSpirit": {
+        "Poltergeister.SeasonalOutfitsSVE.GuntherSpirit": {
           "Condition": "{{SpiritsEve}}"
         }
       }
@@ -15,10 +15,10 @@
       "Target": "Data/Characters",
       "TargetField": ["GuntherSilvian", "Appearance"],
       "Fields": {
-        "Poltergeister.SeasonalCuteSpritesSVE.GuntherSilvianFlowerDance": {
+        "Poltergeister.SeasonalOutfitsSVE.GuntherSilvianFlowerDance": {
           "Condition": "{{FlowerDance}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.GuntherSilvianSpirit": {
+        "Poltergeister.SeasonalOutfitsSVE.GuntherSilvianSpirit": {
           "Condition": "{{SpiritsEve}}"
         }
       }

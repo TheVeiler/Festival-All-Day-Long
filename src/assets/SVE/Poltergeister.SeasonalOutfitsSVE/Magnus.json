@@ -5,7 +5,7 @@
       "Target": "Data/Characters",
       "TargetField": ["Wizard", "Appearance"],
       "Fields": {
-        "Poltergeister.SeasonalCuteSpritesSVE.MagnusFlowerDance": {
+        "Poltergeister.SeasonalOutfitsSVE.MagnusFlowerDance": {
           "Condition": "{{FlowerDance}}"
         }
       }

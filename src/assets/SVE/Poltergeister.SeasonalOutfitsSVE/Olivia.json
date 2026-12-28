@@ -5,17 +5,17 @@
       "Target": "Data/Characters",
       "TargetField": ["Olivia", "Appearance"],
       "Fields": {
-        "Poltergeister.SeasonalCuteSpritesSVE.OliviaEggFestival": {
+        "Poltergeister.SeasonalOutfitsSVE.OliviaEggFestival": {
           "Condition": "{{EggFest}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.OliviaFlowerDance": {
+        "Poltergeister.SeasonalOutfitsSVE.OliviaFlowerDance": {
           "Condition": "{{FlowerDance}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.OliviaSpirit": {
+        "Poltergeister.SeasonalOutfitsSVE.OliviaSpirit": {
           "Condition": "{{SpiritsEve}}"
         },
 
-        "Poltergeister.SeasonalCuteSpritesSVE.OliviaAerobics": {
+        "Poltergeister.SeasonalOutfitsSVE.OliviaAerobics": {
           "Condition": "{{AerobicsClass}}"
         }
       }

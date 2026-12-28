@@ -5,9 +5,6 @@
       "Target": "Data/Characters",
       "TargetField": ["Kiwi", "Appearance"],
       "Fields": {
-        "Rafseazz.RSVSeasonalOutfits.Kiwi.FlowerDance": {
-          "Condition": "{{FlowerDance}}"
-        },
         "Rafseazz.RSVSeasonalOutfits.Kiwi.SpiritsEve1": {
           "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 1}}"
         },

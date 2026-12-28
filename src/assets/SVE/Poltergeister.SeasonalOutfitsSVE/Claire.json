@@ -5,14 +5,14 @@
       "Target": "Data/Characters",
       "TargetField": ["Claire", "Appearance"],
       "Fields": {
-        "Poltergeister.SeasonalCuteSpritesSVE.ClaireFlowerDance": {
+        "Poltergeister.SeasonalOutfitsSVE.ClaireFlowerDance": {
           "Condition": "{{FlowerDance}}"
         },
-        "Poltergeister.SeasonalCuteSpritesSVE.ClaireSpirit": {
+        "Poltergeister.SeasonalOutfitsSVE.ClaireSpirit": {
           "Condition": "{{SpiritsEve}}"
         },
 
-        "Poltergeister.SeasonalCuteSpritesSVE.ClaireAerobics": {
+        "Poltergeister.SeasonalOutfitsSVE.ClaireAerobics": {
           "Condition": "{{AerobicsClass}}"
         }
       }
