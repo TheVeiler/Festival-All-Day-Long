@@ -9,7 +9,6 @@
     "UniqueID": "Pathoschild.ContentPatcher"
   },
   "Dependencies": [
-    /***** MANDATORY DEPENDENCIES */
     {
       "UniqueID": "Poltergeister.SeasonalCuteCharacters",
       "IsRequired": true
@@ -18,7 +17,7 @@
       "UniqueID": "Spiderbuttons.CMCT",
       "IsRequired": true
     },
-    /***** OPTIONAL DEPENDENCIES */
+
     {
       "UniqueID": "Poltergeister.SeasonalCuteSpritesSVE",
       "IsRequired": false

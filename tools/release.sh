@@ -8,12 +8,16 @@ RAR_BIN="/e/winrar/Rar.exe" # Path to WINRAR executable
 if [[ ! -f "$RAR_BIN" ]]; then
     echo "[ERROR] Incorrect WinRAR path." >&2
     exit 1
+else
+    echo "Found rar_bin $RAR_BIN."
 fi
 
 MANIFEST="./src/manifest.json"
 if [[ ! -f "$MANIFEST" ]]; then
     echo "[ERROR] $MANIFEST not found." >&2
     exit 1
+else
+    echo "Found manifest $MANIFEST."
 fi
 
 NAME=$(powershell.exe -NoProfile -Command "(Get-Content '$MANIFEST' -Raw | ConvertFrom-Json).Name" | tr -d '\r')
@@ -21,6 +25,9 @@ VERSION=$(powershell.exe -NoProfile -Command "(Get-Content '$MANIFEST' -Raw | Co
 if [[ -z "$NAME" || -z "$VERSION" ]]; then
     echo "[ERROR] Could not extract 'Name' or 'Version' from $MANIFEST." >&2
     exit 1
+else
+    echo "Found name $NAME."
+    echo "Found version $VERSION."
 fi
 
 TARGET_DIR="${NAME}_v${VERSION}"
