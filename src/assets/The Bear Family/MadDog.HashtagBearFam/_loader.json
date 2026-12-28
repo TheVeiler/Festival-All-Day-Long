@@ -1,0 +1,24 @@
+{
+  "Changes": [
+    {
+      "Action": "Include",
+      "FromFile": "assets/The Bear Family/MadDog.HashtagBearFam/Gudrun.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/The Bear Family/MadDog.HashtagBearFam/Gunnar.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/The Bear Family/MadDog.HashtagBearFam/Sigurd.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/The Bear Family/MadDog.HashtagBearFam/Sondra.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/The Bear Family/MadDog.HashtagBearFam/Teren.json"
+    }
+  ]
+}

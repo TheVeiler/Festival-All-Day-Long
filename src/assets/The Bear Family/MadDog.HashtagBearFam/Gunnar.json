@@ -1,0 +1,43 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["MadDog.HashtagBearFam.Gunnar", "Appearance"],
+      "Fields": {
+        "Gunnar Egg Festival": {
+          "Condition": "{{EggFest}}"
+        },
+        "Gunnar Flower Dance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Gunnar Moonlight Jellies": {
+          "Condition": "{{Jellies}}"
+        },
+        "Gunnar SDV Fair": {
+          "Condition": "{{Fair}}"
+        },
+        "Gunnar Spirit Eve": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 1}}"
+        },
+        "Gunnar Spirit Eve Alt Year": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 0}}"
+        },
+        "Gunnar Festival Of Ice": {
+          "Condition": "{{IceFestival}}"
+        },
+        "Gunnar Winter Star": {
+          "Condition": "{{WinterStar}}"
+        },
+
+        /***** CUSTOM CONDITIONS */
+        "Gunnar Luau": {
+          "Condition": "SEASON summer, DAY_OF_MONTH 4 11"
+        },
+        "Gunnar Fireworks Fest": {
+          "Condition": "SEASON summer, DAY_OF_MONTH 20"
+        }
+      }
+    }
+  ]
+}

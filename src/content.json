@@ -116,7 +116,7 @@
   ],
 
   "Changes": [
-    /**** VANILLA LOADER */
+    /***** VANILLA LOADER */
     {
       "Action": "Include",
       "FromFile": "assets/Vanilla/_loader.json"
@@ -142,6 +142,13 @@
       "FromFile": "assets/ES/Poltergeister.SeasonalCuteSpritesES/_loader.json",
       "When": {
         "HasMod": "Poltergeister.SeasonalCuteSpritesES"
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "assets/The Bear Family/MadDog.HashtagBearFam/_loader.json",
+      "When": {
+        "HasMod": "MadDog.HashtagBearFam"
       }
     },
     {

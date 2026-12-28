@@ -15,6 +15,7 @@ NPCs wear their festival outfits from 6:00 AM to 2:00 AM. [Add-on for Seasonal C
 - [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969) - not tested yet
 - [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975) - not tested yet
 - [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045) - not tested yet
+- [Bear Family Custom NPCs - An Add-On for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16197) - not tested yet
 - [Seasonal Outfits for Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202) - not tested yet
 - [Drawberry's Seasonal Cute Characters for SBV](https://www.nexusmods.com/stardewvalley/mods/55702) - not tested yet
 
@@ -49,10 +50,11 @@ You can also toggle Spirit's Eve separately, in case you don't want Pelican Town
 
 By design, **Festival All Day Long** works with **Seasonal Cute Characters**.
 
-It _should_ also work with the following mods, but since I don't play them, I can't say for sure. Please leave a post if you find any bugs with them:
+It _should_ also work with the following mods, but since I don't play them, I can't say for sure. All feedback is welcome:
 - [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)
 - [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)
 - [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)
+- [Bear Family Custom NPCs - An Add-On for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16197)
 - [Seasonal Outfits for Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202)
 - [Drawberry's Seasonal Cute Characters for SBV](https://www.nexusmods.com/stardewvalley/mods/55702)
 
@@ -74,12 +76,12 @@ Compatibility is not guaranteed with mods that alter:
 #### Future updates
 
 - Add support for [Marriageable Candidate Pajamas](https://www.nexusmods.com/stardewvalley/mods/47786)
-- Add support for [Drawberry's Seasonal Cute Characters for the Bear Fam](https://www.nexusmods.com/stardewvalley/mods/45999)
 
 #### 1.4.0
 
 - Added support for [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)
 - Added support for [Drawberry's Seasonal Cute Characters for SBV](https://www.nexusmods.com/stardewvalley/mods/55702)
+- Added support for [Bear Family Custom NPCs - An Add-On for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16197)
 
 #### 1.3.0
 

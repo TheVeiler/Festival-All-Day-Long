@@ -1,0 +1,43 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "TargetField": ["MadDog.HashtagBearFam.Teren", "Appearance"],
+      "Fields": {
+        "Teren Egg Festival": {
+          "Condition": "{{EggFest}}"
+        },
+        "Teren Flower Dance": {
+          "Condition": "{{FlowerDance}}"
+        },
+        "Teren Moonlight Jellies": {
+          "Condition": "{{Jellies}}"
+        },
+        "Teren SDV Fair": {
+          "Condition": "{{Fair}}"
+        },
+        "Teren Spirit Eve": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 1}}"
+        },
+        "Teren Spirit Eve Alt Year": {
+          "Condition": "{{SpiritsEve}}, {{Query: {{Year}} % 2 = 0}}"
+        },
+        "Teren Festival Of Ice": {
+          "Condition": "{{IceFestival}}"
+        },
+        "Teren Winter Star": {
+          "Condition": "{{WinterStar}}"
+        },
+
+        /***** CUSTOM CONDITIONS */
+        "Teren Luau": {
+          "Condition": "SEASON summer, DAY_OF_MONTH 4 11 20"
+        },
+        "Teren Violet Moon": {
+          "Condition": "SEASON fall, DAY_OF_MONTH 1"
+        }
+      }
+    }
+  ]
+}
