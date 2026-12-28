@@ -79,9 +79,9 @@ Compatibility is not guaranteed with mods that alter:
 
 #### 1.4.1
 
-- Compatibily hotfix with **Slightly Cuter Aesthetic for SVE**
-- Compatibily hotfix with **Seasonal Outfits for SVE (Vanilla Style)** (there's a bug with Gunther's portrait left, more investigation needed)
-- Compatibily hotfix with **Seasonal Outfits for Ridgeside Village**
+- Compatibility hotfix with **Slightly Cuter Aesthetic for SVE**
+- Compatibility hotfix with **Seasonal Outfits for SVE (Vanilla Style)** (there's a bug with Gunther's portrait left, more investigation needed)
+- Compatibility hotfix with **Seasonal Outfits for Ridgeside Village**
 
 #### 1.4.0
 
