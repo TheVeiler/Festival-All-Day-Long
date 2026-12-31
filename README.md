@@ -1,6 +1,6 @@
-# Festival All Day Long - Add-on for Seasonal Cute Characters
+# \[SCC\] Festival All Day Long
 
-NPCs wear their festival outfits from 6:00 AM to 2:00 AM. [Add-on for Seasonal Cute Characters]
+NPCs wear their festival outfits from 6:00 AM to 2:00 AM
 
 ## Requirements
 
@@ -14,9 +14,9 @@ NPCs wear their festival outfits from 6:00 AM to 2:00 AM. [Add-on for Seasonal C
 - [Generic Mod Config Menu (GMCM)](https://www.nexusmods.com/stardewvalley/mods/5098) - tested with v1.16.0
 - [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969) - tested with v3.0.0
 - [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975) - tested with v2.0.0
+- [Seasonal Outfits for Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202) - tested with v1.1.3
 - [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045) - not tested yet
 - [Bear Family Custom NPCs - An Add-On for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16197) - not tested yet
-- [Seasonal Outfits for Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202) - tested with v1.1.3
 - [Drawberry's Seasonal Cute Characters for SBV](https://www.nexusmods.com/stardewvalley/mods/55702) - not tested yet
 
 ## Permissions and credits
@@ -53,9 +53,9 @@ By design, **Festival All Day Long** works with **Seasonal Cute Characters**.
 It _should_ also work with the following mods, but since I don't play them, I can't say for sure. All feedback is welcome:
 - [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)
 - [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)
+- [Seasonal Outfits for Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202)
 - [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)
 - [Bear Family Custom NPCs - An Add-On for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16197)
-- [Seasonal Outfits for Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202)
 - [Drawberry's Seasonal Cute Characters for SBV](https://www.nexusmods.com/stardewvalley/mods/55702)
 
 If you want to make it work for your own custom NPCs, you can copy and edit the included template file by replacing "NPC" with your character's internal name. You'll also have to update content.json.
@@ -85,20 +85,20 @@ Compatibility is not guaranteed with mods that alter:
 
 #### 1.4.0
 
-- Added support for [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)
-- Added support for [Drawberry's Seasonal Cute Characters for SBV](https://www.nexusmods.com/stardewvalley/mods/55702)
-- Added support for [Bear Family Custom NPCs - An Add-On for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16197)
+- Added support for **Seasonal Outfits for SVE (Vanilla Style)**
+- Added support for **Drawberry's Seasonal Cute Characters for SBV**
+- Added support for **Bear Family Custom NPCs - An Add-On for East Scarp**
 
 #### 1.3.0
 
-- Added support for [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)
-- Added support for [Seasonal Outfits for Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/18202)
+- Added support for **Seasonal Outfits - Slightly Cuter Aesthetic for SVE**
+- Added support for **Seasonal Outfits for Ridgeside Village**
 - Fixed broken file paths for East Scarp characters
 
 #### 1.2.0
 
 - Fixed Shane console warnings (see [Shane.json](./src/assets/Vanilla/Shane.json) for more info)
-- Added support for [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)
+- Added support for **Seasonal Cute Characters for East Scarp**
 
 #### 1.1.1
 

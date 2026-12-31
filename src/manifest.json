@@ -1,8 +1,8 @@
 {
-  "Name": "Festival All Day Long - Add-on for Seasonal Cute Characters",
+  "Name": "[SCC] Festival All Day Long",
   "Author": "theveiler",
   "Version": "1.4.1",
-  "Description": "NPCs wear their festival outfits from 6:00 AM to 2:00 AM. [Add-on for Seasonal Cute Characters]",
+  "Description": "NPCs wear their festival outfits from 6:00 AM to 2:00 AM",
   "UniqueID": "theveiler.FestivalAllDayLong",
   "UpdateKeys": ["Nexus:57666"],
   "ContentPackFor": {
@@ -27,15 +27,15 @@
       "IsRequired": false
     },
     {
+      "UniqueID": "Rafseazz.RSVSeasonalOutfits",
+      "IsRequired": false
+    },
+    {
       "UniqueID": "Poltergeister.SeasonalCuteSpritesES",
       "IsRequired": false
     },
     {
       "UniqueID": "MadDog.HashtagBearFam",
-      "IsRequired": false
-    },
-    {
-      "UniqueID": "Rafseazz.RSVSeasonalOutfits",
       "IsRequired": false
     },
     {
